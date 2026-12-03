@@ -1,119 +1,5 @@
 [
   {
-    "id": "de5a4577fed97661dbdd",
-    "title": "Actress Selma Blair says she 'did not intend to harm anyone' in plane altercation",
-    "category": "entertainment",
-    "sent_at": "2026-10-17T19:31:23.785720+00:00"
-  },
-  {
-    "id": "0b81a58f5b3fe1314623",
-    "title": "Meta removes language that may have allowed it to scrape news sites",
-    "category": "technology",
-    "sent_at": "2026-10-17T19:31:23.785720+00:00"
-  },
-  {
-    "id": "f1da4b6eb4e4c122ec56",
-    "title": "Replit is no longer working with Anthropic, CEO says",
-    "category": "technology",
-    "sent_at": "2026-10-17T19:31:23.785720+00:00"
-  },
-  {
-    "id": "e094599f96b42c772399",
-    "title": "Gene Schwam, Veteran Hollywood Publicist to Elvis Presley, Julie Andrews and More, Dies at 96",
-    "category": "obituaries",
-    "sent_at": "2026-10-17T19:31:23.785720+00:00"
-  },
-  {
-    "id": "ea76275517c86c9fe643",
-    "title": "Pasadena’s Only Gay Bar, The Boulevard, Faces Oct. 31 Closing",
-    "category": "local",
-    "sent_at": "2026-10-17T19:31:23.785720+00:00"
-  },
-  {
-    "id": "2b91d581e13ab3ed2b5c",
-    "title": "Southern California fires ease as Santa Ana winds die down. But rain could bring new risks",
-    "category": "local",
-    "sent_at": "2026-10-18T19:29:23.892318+00:00"
-  },
-  {
-    "id": "888a300293076b56b809",
-    "title": "Fast-moving California wildfire burns homes as people are ordered to leave",
-    "category": "politics",
-    "sent_at": "2026-10-18T19:29:23.892318+00:00"
-  },
-  {
-    "id": "f3d12530dd735251e147",
-    "title": "PUSD Assessing Potential Local Impact of Statewide Student Testing Data Breach",
-    "category": "local",
-    "sent_at": "2026-10-18T19:29:23.892318+00:00"
-  },
-  {
-    "id": "611efc55ad653530092c",
-    "title": "Altadena Residents Press County Officials Over Rebuilding Rules at Tense Listening Session",
-    "category": "local",
-    "sent_at": "2026-10-18T19:29:23.892318+00:00"
-  },
-  {
-    "id": "3c12d830e52bca2011d1",
-    "title": "Trump endorses embattled Israeli Prime Minister Benjamin Netanyahu for reelection",
-    "category": "politics",
-    "sent_at": "2026-10-18T19:29:23.892318+00:00"
-  },
-  {
-    "id": "42e25c3b139d746d7a1d",
-    "title": "Trump defers federal diesel taxes to help farmers, but states issue warnings",
-    "category": "politics",
-    "sent_at": "2026-10-18T19:29:23.892318+00:00"
-  },
-  {
-    "id": "5d1edf68785e31c88a8f",
-    "title": "Box Office: ‘La Bola Negra’ Scores $277,500 From Four Theaters as Netflix Reports Grosses for First Time Ever",
-    "category": "entertainment",
-    "sent_at": "2026-10-18T19:29:23.892318+00:00"
-  },
-  {
-    "id": "7367892b72471d4d3527",
-    "title": "Curtain Up: ‘La Bola Negra’ Shines As Netflix Shares Grosses In Historic First — Specialty Box Office",
-    "category": "entertainment",
-    "sent_at": "2026-10-18T19:29:23.892318+00:00"
-  },
-  {
-    "id": "c0886a2091db54baafea",
-    "title": "Sergei Loznitsa’s ‘Imperium’ Wins Best Film at BFI London Film Festival",
-    "category": "entertainment",
-    "sent_at": "2026-10-18T19:29:23.892318+00:00"
-  },
-  {
-    "id": "82a6f68356cf8a1bdb91",
-    "title": "London Film Festival: Sergei Loznitsa’s ‘Imperium’ & Sompot Chidgasornpongse’s ‘9 Temples To Heaven’ Among Big Winners — Full List",
-    "category": "entertainment",
-    "sent_at": "2026-10-18T19:29:23.892318+00:00"
-  },
-  {
-    "id": "71e1590c6c971a337879",
-    "title": "Disney agrees to hire the majority of Character.AI’s workforce",
-    "category": "technology",
-    "sent_at": "2026-10-18T19:29:23.892318+00:00"
-  },
-  {
-    "id": "3055ac5eec49bd6dea89",
-    "title": "Anthropic gives outside AI watchdog “employee-like” access",
-    "category": "technology",
-    "sent_at": "2026-10-18T19:29:23.892318+00:00"
-  },
-  {
-    "id": "feaf69e12ce5e3bb0a04",
-    "title": "Video game ownership bill introduced in Congress",
-    "category": "gaming",
-    "sent_at": "2026-10-18T19:29:23.892318+00:00"
-  },
-  {
-    "id": "ec83c68b224ef988dde1",
-    "title": "Margaret Hamilton obituary",
-    "category": "obituaries",
-    "sent_at": "2026-10-18T19:29:23.892318+00:00"
-  },
-  {
     "id": "24429e6794aecfb0d60c",
     "title": "Biljana Plavšić obituary",
     "category": "obituaries",
@@ -4498,5 +4384,119 @@
     "title": "County to Release Hate Crime Report With Regional Findings for Pasadena Area",
     "category": "local",
     "sent_at": "2026-12-02T16:01:30.258831+00:00"
+  },
+  {
+    "id": "cd9cce5912f9f4231f78",
+    "title": "JPL-Led Europa Clipper Set for Close Earth Flyby on Journey to Jupiter",
+    "category": "local",
+    "sent_at": "2026-12-03T20:30:56.154526+00:00"
+  },
+  {
+    "id": "645f3b7ba69a8b4600ba",
+    "title": "City Council Reaffirms Five Budget Priorities Amid Projected $8 Million Shortfall",
+    "category": "local",
+    "sent_at": "2026-12-03T20:30:56.154526+00:00"
+  },
+  {
+    "id": "509dd90463cce6281795",
+    "title": "Storm Brings More Than 3 Inches of Rain to Pasadena",
+    "category": "local",
+    "sent_at": "2026-12-03T20:30:56.154526+00:00"
+  },
+  {
+    "id": "43d5839fde28dec61c94",
+    "title": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
+    "category": "politics",
+    "sent_at": "2026-12-03T20:30:56.154526+00:00"
+  },
+  {
+    "id": "ad788622b3317538c659",
+    "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
+    "category": "politics",
+    "sent_at": "2026-12-03T20:30:56.154526+00:00"
+  },
+  {
+    "id": "7e693f963c41c097c6c2",
+    "title": "WATCH: Nvidia's Jensen Huang testifies in Senate hearing after alleged spy affair",
+    "category": "politics",
+    "sent_at": "2026-12-03T20:30:56.154526+00:00"
+  },
+  {
+    "id": "9edf68d860f0ef4587bf",
+    "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
+    "category": "politics",
+    "sent_at": "2026-12-03T20:30:56.154526+00:00"
+  },
+  {
+    "id": "187752789f78de29ce7c",
+    "title": "SCOTUS skeptical in gun case. And, Nolan Wells' parents discuss fight for answers",
+    "category": "politics",
+    "sent_at": "2026-12-03T20:30:56.154526+00:00"
+  },
+  {
+    "id": "b3fb03ed4672aef81ba6",
+    "title": "What justices signaled as Supreme Court hears case on AR-15 bans",
+    "category": "politics",
+    "sent_at": "2026-12-03T20:30:56.154526+00:00"
+  },
+  {
+    "id": "5513bfa9029e412a0d25",
+    "title": "Emma Watson Makes Rare Public Appearance to Honor Original ‘Harry Potter’ Director and Fights Back Tears: ‘I Am Who I Am as an Actor Because of You’",
+    "category": "entertainment",
+    "sent_at": "2026-12-03T20:30:56.154526+00:00"
+  },
+  {
+    "id": "6886425fe89578f214ef",
+    "title": "AFI Awards Movies Top 10: ‘Odyssey’, ‘Dune 3’, ‘I Play Rocky’, ‘Cliff Booth’ And A Spielberg Surprise On List",
+    "category": "entertainment",
+    "sent_at": "2026-12-03T20:30:56.154526+00:00"
+  },
+  {
+    "id": "993a81a761d45e13d800",
+    "title": "AFI Names Top Films, TV of 2026: ‘Disclosure Day,’ ‘Cupertino’ ‘Cliff Booth’ Among Picks",
+    "category": "entertainment",
+    "sent_at": "2026-12-03T20:30:56.154526+00:00"
+  },
+  {
+    "id": "3f8d04839c14169df0cc",
+    "title": "AFI Top 10: ‘Disclosure Day,’ ‘I Play Rocky’ and ‘Cliff Booth’ Among Surprise Film Entries; TV List Honors New Shows ‘Furious’ and ‘Cupertino’",
+    "category": "entertainment",
+    "sent_at": "2026-12-03T20:30:56.154526+00:00"
+  },
+  {
+    "id": "e80007847ac4e2bdf452",
+    "title": "Google has a new game-making tool for ‘co-creation’ with AI",
+    "category": "technology",
+    "sent_at": "2026-12-03T20:30:56.154526+00:00"
+  },
+  {
+    "id": "0ff1366e916c4c8f6bc5",
+    "title": "Google’s newest app is a collaborative game builder, Pillowfort",
+    "category": "technology",
+    "sent_at": "2026-12-03T20:30:56.154526+00:00"
+  },
+  {
+    "id": "4f25c40a108b53be2500",
+    "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
+    "category": "technology",
+    "sent_at": "2026-12-03T20:30:56.154526+00:00"
+  },
+  {
+    "id": "2c722d5df820097971e6",
+    "title": "Xbox’s next Halo game is being built by Fortnite and Call of Duty veterans",
+    "category": "gaming",
+    "sent_at": "2026-12-03T20:30:56.154526+00:00"
+  },
+  {
+    "id": "bd48d3de8c19f3e1470a",
+    "title": "Ugandan music legend Jose Chameleone dies aged 47",
+    "category": "obituaries",
+    "sent_at": "2026-12-03T20:30:56.154526+00:00"
+  },
+  {
+    "id": "73d820be929ff9702691",
+    "title": "City Committee Backs Hydrogen Bus Program, Leaves Fueling Decision to City Council",
+    "category": "local",
+    "sent_at": "2026-12-03T20:30:56.154526+00:00"
   }
 ]
