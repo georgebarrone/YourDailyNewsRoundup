@@ -1,149 +1,5 @@
 [
   {
-    "id": "b0ef1cc24d7131641e5d",
-    "title": "Amazon is funding a new nuclear plant in Indiana",
-    "category": "technology",
-    "sent_at": "2026-10-19T21:37:52.937145+00:00"
-  },
-  {
-    "id": "c2db526093572521f9f5",
-    "title": "AI game clones are making indie developers afraid to show their work",
-    "category": "gaming",
-    "sent_at": "2026-10-19T21:37:52.937145+00:00"
-  },
-  {
-    "id": "12942407579ac5a74186",
-    "title": "AI Cloning Could Become the Biggest Threat to Video Game Playtests",
-    "category": "gaming",
-    "sent_at": "2026-10-19T21:37:52.937145+00:00"
-  },
-  {
-    "id": "158cd2f9716384cfe6a6",
-    "title": "Richard Riehle Dies: ‘Office Space’ & ‘Bridesmaids’ Actor Was 78",
-    "category": "obituaries",
-    "sent_at": "2026-10-19T21:37:52.937145+00:00"
-  },
-  {
-    "id": "b775009cd1eafe9a72db",
-    "title": "Richard Riehle, ‘Office Space’ Actor, Dies at 78",
-    "category": "obituaries",
-    "sent_at": "2026-10-19T21:37:52.937145+00:00"
-  },
-  {
-    "id": "549809f3974cc692fc45",
-    "title": "Richard Riehle, Character Actor in ‘Office Space,’ ‘Star Trek,’ ‘Bridesmaids’ and More, Dies at 78",
-    "category": "obituaries",
-    "sent_at": "2026-10-19T21:37:52.937145+00:00"
-  },
-  {
-    "id": "21d3407ceb2a362dee47",
-    "title": "LA County Launches $1 Million Eaton Fire Soil Cleanup Program",
-    "category": "local",
-    "sent_at": "2026-10-21T22:44:00.637119+00:00"
-  },
-  {
-    "id": "c770604706c3b92dbf82",
-    "title": "City Council to Revisit Rose Bowl Riders Lease Termination After Brown Act Complaint",
-    "category": "local",
-    "sent_at": "2026-10-21T22:44:00.637119+00:00"
-  },
-  {
-    "id": "f272c59632fcdfe6d1ce",
-    "title": "Career Educator Veronica Elias Challenges the Incumbent in Pasadena’s District 3 School Board Race",
-    "category": "local",
-    "sent_at": "2026-10-21T22:44:00.637119+00:00"
-  },
-  {
-    "id": "3ac1aba64fdd507943cb",
-    "title": "Supreme Court rebuffs Trump administration restrictions on medical care for transgender inmates",
-    "category": "politics",
-    "sent_at": "2026-10-21T22:44:00.637119+00:00"
-  },
-  {
-    "id": "555bbf9c8bec7fe9d638",
-    "title": "Supreme Court upholds pause on Trump's anti-trans prison policy",
-    "category": "politics",
-    "sent_at": "2026-10-21T22:44:00.637119+00:00"
-  },
-  {
-    "id": "30c1f044a9f408fbd730",
-    "title": "US citizen Stephen Hubbard freed by Russia as Trump envoy meets Putin",
-    "category": "politics",
-    "sent_at": "2026-10-21T22:44:00.637119+00:00"
-  },
-  {
-    "id": "f3389ba544519e3bb0a4",
-    "title": "WATCH: Vance defends U.S. envoy Witkoff calling Putin a 'humanitarian' after prisoner release",
-    "category": "politics",
-    "sent_at": "2026-10-21T22:44:00.637119+00:00"
-  },
-  {
-    "id": "adccf11b64294360748b",
-    "title": "A California immigrant and a Nevada group, joined by top Democrats, sue over federal election probes",
-    "category": "politics",
-    "sent_at": "2026-10-21T22:44:00.637119+00:00"
-  },
-  {
-    "id": "2c60c81e21637bf4fd2c",
-    "title": "DOJ's noncitizen voter list is unreliable, officials say. And, U.S. pollution rises",
-    "category": "politics",
-    "sent_at": "2026-10-21T22:44:00.637119+00:00"
-  },
-  {
-    "id": "bce94802af816b1adce9",
-    "title": "Poison Ivy TV Series In Development at HBO With ‘The Penguin’ Showrunner",
-    "category": "entertainment",
-    "sent_at": "2026-10-21T22:44:00.637119+00:00"
-  },
-  {
-    "id": "7b4ef4e9a56c0ec8cedf",
-    "title": "HBO Poison Ivy Show Reportedly Coming From 'The Penguin' Producer",
-    "category": "entertainment",
-    "sent_at": "2026-10-21T22:44:00.637119+00:00"
-  },
-  {
-    "id": "c5c3453394f7bfa420f6",
-    "title": "Poison Ivy DC Series in the Works at HBO With ‘The Penguin’ Exec Lauren LeFranc",
-    "category": "entertainment",
-    "sent_at": "2026-10-21T22:44:00.637119+00:00"
-  },
-  {
-    "id": "480031933ae60b8deebb",
-    "title": "Baldur’s Gate 3 Returns With New Official Sequel Series",
-    "category": "entertainment",
-    "sent_at": "2026-10-21T22:44:00.637119+00:00"
-  },
-  {
-    "id": "5309b3c7eec137b86573",
-    "title": "Meta fined $25bn for 'lies' over user data privacy",
-    "category": "technology",
-    "sent_at": "2026-10-21T22:44:00.637119+00:00"
-  },
-  {
-    "id": "de8a9f75572425c0e591",
-    "title": "Meta ordered to pay $25 billion in case related to Cambridge Analytica scandal",
-    "category": "technology",
-    "sent_at": "2026-10-21T22:44:00.637119+00:00"
-  },
-  {
-    "id": "cdc94824f0231fc8363b",
-    "title": "Meta to create a new class of shares to fund AI push",
-    "category": "technology",
-    "sent_at": "2026-10-21T22:44:00.637119+00:00"
-  },
-  {
-    "id": "c221a7d4503166f3cdf2",
-    "title": "Meta Tops Q3 Revenue Estimates, But Earnings Hit By Teen Lawsuit Settlement; Stock Split Creates Class C Shares",
-    "category": "technology",
-    "sent_at": "2026-10-21T22:44:00.637119+00:00"
-  },
-  {
-    "id": "cda78f4c48ea7539bdf6",
-    "title": "Xbox wants you to pay 24 to 40 cents per hour to stream games you already bought",
-    "category": "gaming",
-    "sent_at": "2026-10-21T22:44:00.637119+00:00"
-  },
-  {
     "id": "245aeea8f73393813e1f",
     "title": "Sir Donald Insall obituary",
     "category": "obituaries",
@@ -4498,5 +4354,149 @@
     "title": "New York City to ban fast e-bikes after fatal crashes",
     "category": "politics",
     "sent_at": "2026-12-04T10:28:04.924068+00:00"
+  },
+  {
+    "id": "6cabeeef246bb51e9409",
+    "title": "Congresswoman Will Press for Altadena Post Office Rebuilding Timeline, Federal Fire Aid at Burned Site Monday",
+    "category": "local",
+    "sent_at": "2026-12-06T01:36:29.724622+00:00"
+  },
+  {
+    "id": "1bf6e8d6c24e54fda241",
+    "title": "Canadian influencer rafted in the L.A. River during storm. Days later, ICE detained him",
+    "category": "local",
+    "sent_at": "2026-12-06T01:36:29.724622+00:00"
+  },
+  {
+    "id": "7c33eb2cfe8df68f188b",
+    "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
+    "category": "technology",
+    "sent_at": "2026-12-06T01:36:29.724622+00:00"
+  },
+  {
+    "id": "c5d06b25d29695bdc85b",
+    "title": "Trump renames 2 California landmarks in honor of John Wayne after airport name change",
+    "category": "politics",
+    "sent_at": "2026-12-06T01:36:29.724622+00:00"
+  },
+  {
+    "id": "96b784db2673580e1cd7",
+    "title": "Trump renames California national forest after John Wayne days after airport removal",
+    "category": "politics",
+    "sent_at": "2026-12-06T01:36:29.724622+00:00"
+  },
+  {
+    "id": "65a2a5f166600e8f6453",
+    "title": "President Trump renames San Bernardino National Forest after John Wayne",
+    "category": "politics",
+    "sent_at": "2026-12-06T01:36:29.724622+00:00"
+  },
+  {
+    "id": "b3c6359b82cef119a9a8",
+    "title": "What you need to know about new White House press secretary Mike Waltz",
+    "category": "politics",
+    "sent_at": "2026-12-06T01:36:29.724622+00:00"
+  },
+  {
+    "id": "9745bae0e1be747dcc39",
+    "title": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
+    "category": "politics",
+    "sent_at": "2026-12-06T01:36:29.724622+00:00"
+  },
+  {
+    "id": "64be8d41e29efbfd8caa",
+    "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+    "category": "politics",
+    "sent_at": "2026-12-06T01:36:29.724622+00:00"
+  },
+  {
+    "id": "e41ed4613b50b0ad2b97",
+    "title": "US military executes Fort Hood attacker by firing squad",
+    "category": "politics",
+    "sent_at": "2026-12-06T01:36:29.724622+00:00"
+  },
+  {
+    "id": "aea22c8dd8c91415632a",
+    "title": "‘Frisco King’: Samuel L. Jackson & Sylvester Stallone In New Clip For Paramount+ Series From Taylor Sheridan",
+    "category": "entertainment",
+    "sent_at": "2026-12-06T01:36:29.724622+00:00"
+  },
+  {
+    "id": "1fef8cb9af3f2218269b",
+    "title": "‘Vought Rising’ Trailer: ‘The Boys’ Prequel Series Teases Supes’ Nefarious Origins — CCXP Brazil",
+    "category": "entertainment",
+    "sent_at": "2026-12-06T01:36:29.724622+00:00"
+  },
+  {
+    "id": "e2b1ce0313bf987b0ef4",
+    "title": "‘Vought Rising’ Trailer: ‘The Boys’ Prequel Sets Amazon Release Date and Drops Super-Charged Footage",
+    "category": "entertainment",
+    "sent_at": "2026-12-06T01:36:29.724622+00:00"
+  },
+  {
+    "id": "f3b09d65e51caec7102d",
+    "title": "‘Vought Rising’ Reveals Premiere Date and Trailer for ‘The Boys’ Spinoff",
+    "category": "entertainment",
+    "sent_at": "2026-12-06T01:36:29.724622+00:00"
+  },
+  {
+    "id": "5eba77a44ffc04eb19c8",
+    "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+    "category": "technology",
+    "sent_at": "2026-12-06T01:36:29.724622+00:00"
+  },
+  {
+    "id": "c8965f9fc3a845c3f397",
+    "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+    "category": "technology",
+    "sent_at": "2026-12-06T01:36:29.724622+00:00"
+  },
+  {
+    "id": "c04877f669cfdb49b942",
+    "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+    "category": "technology",
+    "sent_at": "2026-12-06T01:36:29.724622+00:00"
+  },
+  {
+    "id": "a6d90ef27def053d845f",
+    "title": "Fortnite Infinite Officially Launches and Rewrites the Rules for a 'Victory Royale'",
+    "category": "gaming",
+    "sent_at": "2026-12-06T01:36:29.724622+00:00"
+  },
+  {
+    "id": "46f61d842503b95b5745",
+    "title": "Fortnite launches its ‘next era’ with a new way to play",
+    "category": "gaming",
+    "sent_at": "2026-12-06T01:36:29.724622+00:00"
+  },
+  {
+    "id": "a3462b476f79de2989b0",
+    "title": "Laurence Rosenthal Dies: Oscar-Nominated Composer Of ‘Clash of the Titans’ & ‘Man of La Mancha’ Was 100",
+    "category": "obituaries",
+    "sent_at": "2026-12-06T01:36:29.724622+00:00"
+  },
+  {
+    "id": "47eb1f2cdf86834d5d5d",
+    "title": "Laurence Rosenthal, Composer on ‘Becket,’ ‘Man of La Mancha’ and ‘Fantasy Island,’ Dies at 100",
+    "category": "obituaries",
+    "sent_at": "2026-12-06T01:36:29.724622+00:00"
+  },
+  {
+    "id": "f6e9945b05e448b810f8",
+    "title": "Nvidia CEO Huang said he did not know or could not recall more than 200 times in private interview",
+    "category": "politics",
+    "sent_at": "2026-12-06T01:36:29.724622+00:00"
+  },
+  {
+    "id": "5103007a18d53ab39790",
+    "title": "Nvidia's Huang said 'I do not recall' 138 times when questioned by the House",
+    "category": "politics",
+    "sent_at": "2026-12-06T01:36:29.724622+00:00"
+  },
+  {
+    "id": "ca01348c427f9f68d3bd",
+    "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+    "category": "politics",
+    "sent_at": "2026-12-06T01:36:29.724622+00:00"
   }
 ]
