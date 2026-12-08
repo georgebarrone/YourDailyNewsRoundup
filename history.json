@@ -1,101 +1,5 @@
 [
   {
-    "id": "95f4f075fce6ce44ddbe",
-    "title": "Tom Skerritt, ‘Picket Fences’ and ‘Alien’ Star, Dies at 93",
-    "category": "obituaries",
-    "sent_at": "2026-10-22T20:38:35.105413+00:00"
-  },
-  {
-    "id": "aec73f66b3e914f05e38",
-    "title": "US actor Tom Skerritt, who starred in Picket Fences, Mash and Alien, dies aged 93",
-    "category": "obituaries",
-    "sent_at": "2026-10-22T20:38:35.105413+00:00"
-  },
-  {
-    "id": "74664c653b84aad21654",
-    "title": "Tom Skerritt Dies: ‘Top Gun,’ ‘Picket Fences,’ ‘Alien’ Actor Was 93",
-    "category": "obituaries",
-    "sent_at": "2026-10-22T20:38:35.105413+00:00"
-  },
-  {
-    "id": "7ae74211e26f0c96ffd7",
-    "title": "In-Person Voting Opens Saturday at Two Pasadena Vote Centers, With 12 City Sites by Oct. 31",
-    "category": "local",
-    "sent_at": "2026-10-24T20:39:07.473958+00:00"
-  },
-  {
-    "id": "f41eec3efecd5611d82f",
-    "title": "Eaton Fire Recovery Block Party Saturday Centers on Unveiling Demonstration Homes for Fire Survivors",
-    "category": "local",
-    "sent_at": "2026-10-24T20:39:07.473958+00:00"
-  },
-  {
-    "id": "b1703b1fced6d2ddda74",
-    "title": "Pasadena Unified Says It Would Get $34.5 Million a Year From Taxes Proposition 3 Would Keep in Place",
-    "category": "local",
-    "sent_at": "2026-10-24T20:39:07.473958+00:00"
-  },
-  {
-    "id": "26b51acb630b06aa3fc7",
-    "title": "DOJ orders some California counties to set aside ballots from suspected noncitizens",
-    "category": "politics",
-    "sent_at": "2026-10-24T20:39:07.473958+00:00"
-  },
-  {
-    "id": "18f526ef36476bd822a7",
-    "title": "'This is not normal': Feds demand California counties set aside 'likely' noncitizen ballots",
-    "category": "politics",
-    "sent_at": "2026-10-24T20:39:07.473958+00:00"
-  },
-  {
-    "id": "d3aa4c12a494f0639a2d",
-    "title": "‘Clayface’ Takes Shape As No. 1 With $24M+; ‘You Can See Everything’ Wowing With Possible $20M Second Weekend – Box Office Update",
-    "category": "entertainment",
-    "sent_at": "2026-10-24T20:39:07.473958+00:00"
-  },
-  {
-    "id": "eb8ef56a585fc70be02a",
-    "title": "‘You Can See Everything’ Eyes $20M Second Weekend as ‘Clayface’ Leads Box Office",
-    "category": "entertainment",
-    "sent_at": "2026-10-24T20:39:07.473958+00:00"
-  },
-  {
-    "id": "d3dd263b2d73fc07cbf6",
-    "title": "Box Office: ‘Clayface’ Lands at No. 1 with $10.4 Million Debut, ‘You Can See Everything’ Adds $6.14 Million on Friday",
-    "category": "entertainment",
-    "sent_at": "2026-10-24T20:39:07.473958+00:00"
-  },
-  {
-    "id": "559a59c6d1f70ab3d3c2",
-    "title": "Sylvester Stallone On Casting Daughter In ‘Tulsa King’: “Of Course It’s Nepotism, You Idiot”",
-    "category": "entertainment",
-    "sent_at": "2026-10-24T20:39:07.473958+00:00"
-  },
-  {
-    "id": "ba447f97a4ef2e931b4b",
-    "title": "Sylvester Stallone Says Daughter’s ‘Tulsa King’ Casting Is ‘Of Course’ Nepotism: ‘Obviously We Let Them Have Every Advantage’",
-    "category": "entertainment",
-    "sent_at": "2026-10-24T20:39:07.473958+00:00"
-  },
-  {
-    "id": "c7aa9b7dfeaf83bd70a0",
-    "title": "Pennsylvania will require labels on AI-generated ads",
-    "category": "technology",
-    "sent_at": "2026-10-24T20:39:07.473958+00:00"
-  },
-  {
-    "id": "585ea363f084ac16178f",
-    "title": "OpenAI says it will no longer train its AI models on the live internet, citing “significant risks”",
-    "category": "technology",
-    "sent_at": "2026-10-24T20:39:07.473958+00:00"
-  },
-  {
-    "id": "465ee9cfed8a723e5101",
-    "title": "One Piece Is Officially Coming to Fortnite",
-    "category": "gaming",
-    "sent_at": "2026-10-24T20:39:07.473958+00:00"
-  },
-  {
     "id": "3ee066c0d3d4c2ac4fed",
     "title": "Anika Rashaun Dies: ‘Real World’, ‘The Challenge’ Alum Was 34",
     "category": "obituaries",
@@ -4498,5 +4402,101 @@
     "title": "‘Chicago Med’ Stars Pay Tribute to Marlyne Barrett: “A Truly Gifted Actor”",
     "category": "entertainment",
     "sent_at": "2026-12-07T01:49:55.932221+00:00"
+  },
+  {
+    "id": "33f36789c888a1384aab",
+    "title": "City Council to Reverse 2024 Decision on 49-Unit Housing Project Following Court Order",
+    "category": "local",
+    "sent_at": "2026-12-08T06:43:35.854885+00:00"
+  },
+  {
+    "id": "f7d7c8b413d03e578ff6",
+    "title": "Preliminary Hearing Date to Be Set Monday for Pasadena Fire Captain Charged in Child Sex Abuse Case",
+    "category": "local",
+    "sent_at": "2026-12-08T06:43:35.854885+00:00"
+  },
+  {
+    "id": "5171fabe063bd56e4531",
+    "title": "Trump seeks to divert TikTok settlement funds to build his triumphal arch",
+    "category": "politics",
+    "sent_at": "2026-12-08T06:43:35.854885+00:00"
+  },
+  {
+    "id": "f3efc9f2da3af3e022df",
+    "title": "Trump wants to fund his arch with TikTok settlement money. Critics call it illegal",
+    "category": "politics",
+    "sent_at": "2026-12-08T06:43:35.854885+00:00"
+  },
+  {
+    "id": "f665d6483c2619e357ba",
+    "title": "White House uses $300m in settlement funds for Trump's DC projects",
+    "category": "politics",
+    "sent_at": "2026-12-08T06:43:35.854885+00:00"
+  },
+  {
+    "id": "8ac23c2eccc076c480db",
+    "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+    "category": "politics",
+    "sent_at": "2026-12-08T06:43:35.854885+00:00"
+  },
+  {
+    "id": "99d557f2427fd488b522",
+    "title": "City Council to Consider Certifying Measure PFD Election Results Monday",
+    "category": "politics",
+    "sent_at": "2026-12-08T06:43:35.854885+00:00"
+  },
+  {
+    "id": "ba30b00ea6a2ac6f1ebe",
+    "title": "The Odyssey leads Golden Globe nominations as Hollywood awards race kicks off",
+    "category": "entertainment",
+    "sent_at": "2026-12-08T06:43:35.854885+00:00"
+  },
+  {
+    "id": "f7674f42f9faba272e22",
+    "title": "How ‘Coyote Vs. Acme’ Prevailed Against Warner Bros Axing & Merger With Golden Globe Nomination & $124M Global Box Office",
+    "category": "entertainment",
+    "sent_at": "2026-12-08T06:43:35.854885+00:00"
+  },
+  {
+    "id": "429860fc2e752d7b1bd9",
+    "title": "Here are the first photos from NASA’s new Roman Space Telescope",
+    "category": "technology",
+    "sent_at": "2026-12-08T06:43:35.854885+00:00"
+  },
+  {
+    "id": "8976cebc47bb5d7ce725",
+    "title": "Nasa publishes first images of the Universe from new space telescope",
+    "category": "politics",
+    "sent_at": "2026-12-08T06:43:35.854885+00:00"
+  },
+  {
+    "id": "1c630d5138ae4b7a26ee",
+    "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
+    "category": "technology",
+    "sent_at": "2026-12-08T06:43:35.854885+00:00"
+  },
+  {
+    "id": "d972735f5e6af348789e",
+    "title": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
+    "category": "technology",
+    "sent_at": "2026-12-08T06:43:35.854885+00:00"
+  },
+  {
+    "id": "b1dcbcc2f60c3f564d88",
+    "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+    "category": "gaming",
+    "sent_at": "2026-12-08T06:43:35.854885+00:00"
+  },
+  {
+    "id": "5070955c97fdaea5bae4",
+    "title": "Civil rights attorney Stephen Yagman, who returned from disbarment to fight for homeless people, dies",
+    "category": "obituaries",
+    "sent_at": "2026-12-08T06:43:35.854885+00:00"
+  },
+  {
+    "id": "492ced5b8c0c86beb115",
+    "title": "Adam McKay Says His Jeffrey Epstein TV Series Was Rejected By ‘Every Single’ Studio, Streamer and Network: ‘There Is a Minefield of Subjects In Hollywood You Have to Avoid’",
+    "category": "entertainment",
+    "sent_at": "2026-12-08T06:43:35.854885+00:00"
   }
 ]
