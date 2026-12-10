@@ -1,77 +1,5 @@
 [
   {
-    "id": "0d4e00e922bf4b8de3cc",
-    "title": "Council to Consider Nearly $1 Million Federal Grant for Groundwater Treatment Plant",
-    "category": "politics",
-    "sent_at": "2026-10-26T22:08:44.024637+00:00"
-  },
-  {
-    "id": "8bdd49ce3f74207cec40",
-    "title": "Ex-FBI chief James Comey faces federal charges for third time",
-    "category": "politics",
-    "sent_at": "2026-10-26T22:08:44.024637+00:00"
-  },
-  {
-    "id": "b7a53c8f63ad9db44b62",
-    "title": "Trump administration charges former FBI Director James Comey for the third time",
-    "category": "entertainment",
-    "sent_at": "2026-10-26T22:08:44.024637+00:00"
-  },
-  {
-    "id": "85fdce1232a6e4e7df06",
-    "title": "Trump administration illegally fired James Comey's daughter, judge rules",
-    "category": "politics",
-    "sent_at": "2026-10-26T22:08:44.024637+00:00"
-  },
-  {
-    "id": "236699c65f01a9406acf",
-    "title": "Judge says DOJ illegally fired the daughter of former FBI director Comey",
-    "category": "entertainment",
-    "sent_at": "2026-10-26T22:08:44.024637+00:00"
-  },
-  {
-    "id": "cdad3c6fd61b4e4fa829",
-    "title": "Trump DOJ illegally fired ex-FBI director's daughter, Maurene Comey, as a federal prosecutor, judge rules",
-    "category": "entertainment",
-    "sent_at": "2026-10-26T22:08:44.024637+00:00"
-  },
-  {
-    "id": "8a795b35bb5a94a3bd6d",
-    "title": "Lionsgate Forms Joint Venture With Steven Paul, Movie Producer Who Has Had Trump’s Ear",
-    "category": "entertainment",
-    "sent_at": "2026-10-26T22:08:44.024637+00:00"
-  },
-  {
-    "id": "42fac37a34260f3aa113",
-    "title": "Steven Paul’s SP Media Creates Joint Venture With Lionsgate To Expand New Businesses, Closes Film Pact",
-    "category": "entertainment",
-    "sent_at": "2026-10-26T22:08:44.024637+00:00"
-  },
-  {
-    "id": "dc1e15f6f2cb61b18dd4",
-    "title": "L.A. Film School Escapes Whistleblower Lawsuit as Judge Punishes Lawyer for AI Use",
-    "category": "entertainment",
-    "sent_at": "2026-10-26T22:08:44.024637+00:00"
-  },
-  {
-    "id": "756497bb459272c1143f",
-    "title": "Anthropic warns of 'catastrophic risk' to humankind ahead of blockbuster share listing",
-    "category": "technology",
-    "sent_at": "2026-10-26T22:08:44.024637+00:00"
-  },
-  {
-    "id": "c5d956352473047a2026",
-    "title": "Apple acknowledges iPhone Duo display ‘issue’ after reports of cracked screens",
-    "category": "technology",
-    "sent_at": "2026-10-26T22:08:44.024637+00:00"
-  },
-  {
-    "id": "5272ce64e1e93c648a64",
-    "title": "Uh-oh, it sounds like the iPhone Duo keeps cracking and users aren’t happy about it",
-    "category": "technology",
-    "sent_at": "2026-10-26T22:08:44.024637+00:00"
-  },
-  {
     "id": "e9b4c2b14ca7f83e94e5",
     "title": "Some iPhone Duo screens are already failing",
     "category": "technology",
@@ -4498,5 +4426,77 @@
     "title": "Jeremy Leven, ‘The Notebook’ and ‘My Sister’s Keeper’ Screenwriter, Dies at 85",
     "category": "obituaries",
     "sent_at": "2026-12-09T04:40:34.705853+00:00"
+  },
+  {
+    "id": "c8f038b9d81c6a8b9f8e",
+    "title": "Student Earthquake Simulator Wins Rep. Chu’s App Challenge for Pasadena-Area District",
+    "category": "local",
+    "sent_at": "2026-12-10T08:47:31.969033+00:00"
+  },
+  {
+    "id": "aad85987e1d3f5e0d22f",
+    "title": "Pasadena Police Draft Rules for Artificial Intelligence-Assisted Reports Go to Oversight Commission Thursday",
+    "category": "local",
+    "sent_at": "2026-12-10T08:47:31.969033+00:00"
+  },
+  {
+    "id": "659ecc9c6e522bff9b2b",
+    "title": "County Supervisors Approve All-Way Stops on Altadena’s Oxford Avenue and Again Extend No-Bid Powers for Eaton Fire Repairs",
+    "category": "local",
+    "sent_at": "2026-12-10T08:47:31.969033+00:00"
+  },
+  {
+    "id": "e41cdf812c59555e36e5",
+    "title": "Supreme Court weighs Trump's third-country deportations",
+    "category": "politics",
+    "sent_at": "2026-12-10T08:47:31.969033+00:00"
+  },
+  {
+    "id": "48f14b9e6bceae88af4b",
+    "title": "WATCH LIVE: House passes short-term government funding bill in bid to avoid shutdown",
+    "category": "politics",
+    "sent_at": "2026-12-10T08:47:31.969033+00:00"
+  },
+  {
+    "id": "51cdbe18dcb1127f8c9f",
+    "title": "Republicans are on divergent paths as they try to avoid another government shutdown",
+    "category": "politics",
+    "sent_at": "2026-12-10T08:47:31.969033+00:00"
+  },
+  {
+    "id": "d6368d0b71b561172527",
+    "title": "Ranbir Kapoor, Vicky Kaushal Become Romantic Rivals Over Alia Bhatt in Sanjay Leela Bhansali’s Spectacular ‘Love & War’ Trailer (EXCLUSIVE)",
+    "category": "entertainment",
+    "sent_at": "2026-12-10T08:47:31.969033+00:00"
+  },
+  {
+    "id": "bfa491190720852548c3",
+    "title": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker",
+    "category": "technology",
+    "sent_at": "2026-12-10T08:47:31.969033+00:00"
+  },
+  {
+    "id": "bb12f834999737dca602",
+    "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+    "category": "technology",
+    "sent_at": "2026-12-10T08:47:31.969033+00:00"
+  },
+  {
+    "id": "55fc62274a1356a0525e",
+    "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+    "category": "technology",
+    "sent_at": "2026-12-10T08:47:31.969033+00:00"
+  },
+  {
+    "id": "0ae65ca43175ca7a04ad",
+    "title": "‘Twin Peaks’ Video Game Has David Lynch Estate & Mark Frost’s “Seal Of Approval”",
+    "category": "gaming",
+    "sent_at": "2026-12-10T08:47:31.969033+00:00"
+  },
+  {
+    "id": "e18d4bd2423868e3fe21",
+    "title": "L.A. wants judge to order Olympics organizing group LA28 to release financial records",
+    "category": "local",
+    "sent_at": "2026-12-10T08:47:31.969033+00:00"
   }
 ]
