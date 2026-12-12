@@ -1,113 +1,5 @@
 [
   {
-    "id": "092e8ceea2bd79fc970f",
-    "title": "Anthropic is burning gas to feed the AI boom",
-    "category": "technology",
-    "sent_at": "2026-10-26T23:05:43.426385+00:00"
-  },
-  {
-    "id": "a11cb4be5db84c058b33",
-    "title": "Microsoft Offers Buyouts To 60,000, A Quarter Of Its Workforce",
-    "category": "gaming",
-    "sent_at": "2026-10-26T23:05:43.426385+00:00"
-  },
-  {
-    "id": "920a745cd2931524099f",
-    "title": "Microsoft offers buyouts to around 60,000 employees",
-    "category": "technology",
-    "sent_at": "2026-10-26T23:05:43.426385+00:00"
-  },
-  {
-    "id": "b2b125ee3ebb77fe7962",
-    "title": "Eric Bauza, voice of Bugs Bunny and Daffy Duck, dies aged 46",
-    "category": "obituaries",
-    "sent_at": "2026-10-26T23:05:43.426385+00:00"
-  },
-  {
-    "id": "0ae16f4efd2df7deecf8",
-    "title": "Eric Bauza’s ‘Looney Tunes’ Legacy: ‘Coyote vs. Acme’ Producer Says Voice Actor Behind Bugs Bunny and More Had a ‘Deep Love of the Craft’",
-    "category": "entertainment",
-    "sent_at": "2026-10-26T23:05:43.426385+00:00"
-  },
-  {
-    "id": "1c5be418f74d866186d4",
-    "title": "Indio Downey Books First Lead Movie Role With Addiction Drama ‘Love In Vein’; ‘American Psycho’ Producer Aboard",
-    "category": "entertainment",
-    "sent_at": "2026-10-26T23:05:43.426385+00:00"
-  },
-  {
-    "id": "c6e186f4634a8ecac35a",
-    "title": "It’s Queen Irene! 2027 Rose Queen Announced This Afternoon",
-    "category": "local",
-    "sent_at": "2026-10-27T22:55:45.938904+00:00"
-  },
-  {
-    "id": "bb14f07f11eda80eb938",
-    "title": "‘Altadena: One Fire After Another’ Documentary Set by Former ’60 Minutes’ Producers (EXCLUSIVE)",
-    "category": "local",
-    "sent_at": "2026-10-27T22:55:45.938904+00:00"
-  },
-  {
-    "id": "aa4613e3e21a3dabc7de",
-    "title": "Caltech Leads NASA Mission to Make the First Deep Ultraviolet All-Sky Maps",
-    "category": "local",
-    "sent_at": "2026-10-27T22:55:45.938904+00:00"
-  },
-  {
-    "id": "a726ceb69052d1cac00c",
-    "title": "Grand jury refuses to indict former White House aide Cassidy Hutchinson, AP sources say",
-    "category": "politics",
-    "sent_at": "2026-10-27T22:55:45.938904+00:00"
-  },
-  {
-    "id": "6f245b9bb8c142f8baef",
-    "title": "Poll gauges voter enthusiasm for both parties a week before election",
-    "category": "politics",
-    "sent_at": "2026-10-27T22:55:45.938904+00:00"
-  },
-  {
-    "id": "1930dec01d8d66a6d968",
-    "title": "Democrats have a midterm edge, poll shows. And, Israelis vote in high-stakes election",
-    "category": "politics",
-    "sent_at": "2026-10-27T22:55:45.938904+00:00"
-  },
-  {
-    "id": "4d426a977447ab5efea7",
-    "title": "A judge halted D.C. golf course renovations. Trump says they'll still start next month",
-    "category": "politics",
-    "sent_at": "2026-10-27T22:55:45.938904+00:00"
-  },
-  {
-    "id": "ab931a8c5dd74c450848",
-    "title": "‘The Birds’ Reboot: Sarah Snook to Lead HBO Limited Series Take on Hitchcock Classic",
-    "category": "entertainment",
-    "sent_at": "2026-10-27T22:55:45.938904+00:00"
-  },
-  {
-    "id": "256cd1b811ac08910d16",
-    "title": "‘The Birds’ Series With Sarah Snook in the Works at HBO",
-    "category": "entertainment",
-    "sent_at": "2026-10-27T22:55:45.938904+00:00"
-  },
-  {
-    "id": "af54701e3710d5455ef5",
-    "title": "‘Nobody Wants This’ Has Netflix’s Best Scripted Comedy Return Of The Year Despite 28% Audience Decline For Season 3 Debut",
-    "category": "entertainment",
-    "sent_at": "2026-10-27T22:55:45.938904+00:00"
-  },
-  {
-    "id": "4d99e7dc709b38dcb72c",
-    "title": "‘Nobody Wants This’ Season 3 Opens With 6.2 Million Views in Four Days",
-    "category": "entertainment",
-    "sent_at": "2026-10-27T22:55:45.938904+00:00"
-  },
-  {
-    "id": "433e6cf33c878b200968",
-    "title": "Apple refreshes the iMac, entry-level MacBook Pro with the M6 chip",
-    "category": "technology",
-    "sent_at": "2026-10-27T22:55:45.938904+00:00"
-  },
-  {
     "id": "65df9bca02e321f30f2b",
     "title": "Guidewire buys Hyperexponential for $1.7B in cash",
     "category": "technology",
@@ -4498,5 +4390,113 @@
     "title": "Robert Singleton, Freedom Rider and influential UCLA professor, dies at 90",
     "category": "obituaries",
     "sent_at": "2026-12-11T10:06:54.165119+00:00"
+  },
+  {
+    "id": "312ef7c37b6adb2e579c",
+    "title": "Edison CEO to retire amid scrutiny of utility's role in deadly Eaton fire",
+    "category": "local",
+    "sent_at": "2026-12-12T10:30:41.450431+00:00"
+  },
+  {
+    "id": "4d4b2521d153779d321e",
+    "title": "Edison International Names Southern California Edison Chief Steven Powell Its Next Chief Executive Officer",
+    "category": "local",
+    "sent_at": "2026-12-12T10:30:41.450431+00:00"
+  },
+  {
+    "id": "a31090a55d1c13e1538f",
+    "title": "L.A. County seeks injunction forcing State Farm to continue fire victim payments",
+    "category": "local",
+    "sent_at": "2026-12-12T10:30:41.450431+00:00"
+  },
+  {
+    "id": "c83ba0723b16013ae766",
+    "title": "Pasadena police will use AI to audit body-cam footage after officer-on-officer 'horseplay' shooting",
+    "category": "local",
+    "sent_at": "2026-12-12T10:30:41.450431+00:00"
+  },
+  {
+    "id": "1db77c3fa3da46a5080c",
+    "title": "Senate passes funding bill to avert US government shutdown",
+    "category": "politics",
+    "sent_at": "2026-12-12T10:30:41.450431+00:00"
+  },
+  {
+    "id": "ce85c31cf9f203503826",
+    "title": "Senate OKs bill to avert shutdown, pushing key decisions into next year",
+    "category": "politics",
+    "sent_at": "2026-12-12T10:30:41.450431+00:00"
+  },
+  {
+    "id": "3275cb46709f5d0ed781",
+    "title": "WATCH LIVE: Senate expected to vote on continuing resolution to avoid shutdown",
+    "category": "politics",
+    "sent_at": "2026-12-12T10:30:41.450431+00:00"
+  },
+  {
+    "id": "bba42cd43b33ea3ca7f4",
+    "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+    "category": "politics",
+    "sent_at": "2026-12-12T10:30:41.450431+00:00"
+  },
+  {
+    "id": "367f6b7d4af1c1e553ef",
+    "title": "What we know about the Milwaukee Islamic center shooting",
+    "category": "politics",
+    "sent_at": "2026-12-12T10:30:41.450431+00:00"
+  },
+  {
+    "id": "67d167d899ad41a01114",
+    "title": "Supreme Court to weigh Trump's bid to keep U.S. attorneys in power without Senate approval",
+    "category": "politics",
+    "sent_at": "2026-12-12T10:30:41.450431+00:00"
+  },
+  {
+    "id": "535a30d165a6a88b910d",
+    "title": "Supreme Court to hear case challenging Trump's picks for top federal prosecutors",
+    "category": "politics",
+    "sent_at": "2026-12-12T10:30:41.450431+00:00"
+  },
+  {
+    "id": "6773f6b6a1070d4fe7f7",
+    "title": "Netflix Lands FIFA Men’s World Cup Streaming Rights for 2030 and 2034 for Almost $4 Billion",
+    "category": "entertainment",
+    "sent_at": "2026-12-12T10:30:41.450431+00:00"
+  },
+  {
+    "id": "d7db406a81fd5ea68874",
+    "title": "Say Goodbye to a Major Streaming Service: Paramount Plus Is Officially Being Phased Out",
+    "category": "entertainment",
+    "sent_at": "2026-12-12T10:30:41.450431+00:00"
+  },
+  {
+    "id": "0377ef84a0e9eaf74531",
+    "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+    "category": "technology",
+    "sent_at": "2026-12-12T10:30:41.450431+00:00"
+  },
+  {
+    "id": "0dc66abecc3acabce1a5",
+    "title": "Harley-Davidson’s electric motorcycle spin-off LiveWire filed for bankruptcy",
+    "category": "technology",
+    "sent_at": "2026-12-12T10:30:41.450431+00:00"
+  },
+  {
+    "id": "4f76a759e6f75aa08b3e",
+    "title": "Maceo Parker obituary",
+    "category": "obituaries",
+    "sent_at": "2026-12-12T10:30:41.450431+00:00"
+  },
+  {
+    "id": "f6012a0bd05bcfa5d8b3",
+    "title": "Eisenkot becomes Israel's new PM. And, why Diane Rehm wants a physician-assisted death",
+    "category": "politics",
+    "sent_at": "2026-12-12T10:30:41.450431+00:00"
+  },
+  {
+    "id": "e0092551a2d6208eda00",
+    "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+    "category": "politics",
+    "sent_at": "2026-12-12T10:30:41.450431+00:00"
   }
 ]
