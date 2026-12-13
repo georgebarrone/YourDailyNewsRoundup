@@ -1,89 +1,5 @@
 [
   {
-    "id": "65df9bca02e321f30f2b",
-    "title": "Guidewire buys Hyperexponential for $1.7B in cash",
-    "category": "technology",
-    "sent_at": "2026-10-27T22:55:45.938904+00:00"
-  },
-  {
-    "id": "948f00f8a30d2e11590c",
-    "title": "GTA 6 Download Install Size Revealed on PS5",
-    "category": "gaming",
-    "sent_at": "2026-10-27T22:55:45.938904+00:00"
-  },
-  {
-    "id": "24d83d173e53651c5785",
-    "title": "Kevin Bleyer, Emmy-winning ‘Daily Show’ Writer, Dies at 54 in Car Accident",
-    "category": "obituaries",
-    "sent_at": "2026-10-27T22:55:45.938904+00:00"
-  },
-  {
-    "id": "26c5f4146b6303cb21fb",
-    "title": "Kevin Bleyer Dies: Emmy Winning ‘Daily Show’ Writer & Barack Obama Speech Writer Dies In Car Crash At 54",
-    "category": "obituaries",
-    "sent_at": "2026-10-27T22:55:45.938904+00:00"
-  },
-  {
-    "id": "fdb8c9baa0b6a7e94aff",
-    "title": "Kevin Bleyer, Emmy-Winning ‘Daily Show’ Writer, Dies at 54 in Car Crash",
-    "category": "obituaries",
-    "sent_at": "2026-10-27T22:55:45.938904+00:00"
-  },
-  {
-    "id": "8681c251e61445b6c2b3",
-    "title": "Los Angeles approves ban on oil production after years-long fight",
-    "category": "local",
-    "sent_at": "2026-10-28T23:06:06.905574+00:00"
-  },
-  {
-    "id": "b5804a6a8e77ba18e81f",
-    "title": "Police Seek Federal Grant to Train Officers to Operate Drones",
-    "category": "politics",
-    "sent_at": "2026-10-28T23:06:06.905574+00:00"
-  },
-  {
-    "id": "506b04ed21743a1038da",
-    "title": "City Council Approves Federal Funding for Groundwater Treatment Plant",
-    "category": "politics",
-    "sent_at": "2026-10-28T23:06:06.905574+00:00"
-  },
-  {
-    "id": "2e871bd74c810b82929d",
-    "title": "Alexander Payne Sued by ‘Luca’ Screenwriter Over Plagiarism on ‘The Holdovers’",
-    "category": "entertainment",
-    "sent_at": "2026-10-28T23:06:06.905574+00:00"
-  },
-  {
-    "id": "0d6df95e45ba3d29cc82",
-    "title": "Amazon Developing Alesia Dangerfield Drama Series ‘Whiskey Matriarch’ Starring Taraji P. Henson",
-    "category": "entertainment",
-    "sent_at": "2026-10-28T23:06:06.905574+00:00"
-  },
-  {
-    "id": "1aab3cdba181336af195",
-    "title": "Details of thousands of US immigration agents leaked in major hack",
-    "category": "technology",
-    "sent_at": "2026-10-28T23:06:06.905574+00:00"
-  },
-  {
-    "id": "b6ad05727112179f3446",
-    "title": "A hacker stole more than 40,000 DHS employee records",
-    "category": "technology",
-    "sent_at": "2026-10-28T23:06:06.905574+00:00"
-  },
-  {
-    "id": "a8da8fe6f1d2eb26e19e",
-    "title": "Hacker stole personnel data about thousands of Homeland Security employees, including CBP and ICE agents",
-    "category": "technology",
-    "sent_at": "2026-10-28T23:06:06.905574+00:00"
-  },
-  {
-    "id": "7b5653451a244c2d34ef",
-    "title": "Google launches Gemini 4 Carbon with a ‘significant leap’ in cybersecurity",
-    "category": "technology",
-    "sent_at": "2026-10-28T23:06:06.905574+00:00"
-  },
-  {
     "id": "53f663129e694e75d919",
     "title": "Barbara Barrie, Oscar-Nominated Star of ‘Barney Miller’ and ‘Breaking Away,’ Dies at 95",
     "category": "obituaries",
@@ -4498,5 +4414,89 @@
     "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
     "category": "politics",
     "sent_at": "2026-12-12T10:30:41.450431+00:00"
+  },
+  {
+    "id": "dbe76222f69b21546705",
+    "title": "State Rejects Edison Executive Pay Plan; Local Electeds Applaud",
+    "category": "local",
+    "sent_at": "2026-12-13T08:28:25.963506+00:00"
+  },
+  {
+    "id": "1d0da76f4c93dff929a3",
+    "title": "County Seeks to Preserve Fire Survivors’ Housing Payments",
+    "category": "local",
+    "sent_at": "2026-12-13T08:28:25.963506+00:00"
+  },
+  {
+    "id": "98caae73fc958c98d7fc",
+    "title": "In Wake of “Horseplay” Shooting, Police Start New Program That Audits Random Officer Body Camera Video",
+    "category": "local",
+    "sent_at": "2026-12-13T08:28:25.963506+00:00"
+  },
+  {
+    "id": "1249aa7fbfd9f40cd79b",
+    "title": "Trump signs bill that keeps the government open and averts shutdown",
+    "category": "politics",
+    "sent_at": "2026-12-13T08:28:25.963506+00:00"
+  },
+  {
+    "id": "ce0c98a827578a5aaa15",
+    "title": "Senate passes stopgap bill, narrowly averting government shutdown",
+    "category": "politics",
+    "sent_at": "2026-12-13T08:28:25.963506+00:00"
+  },
+  {
+    "id": "3e7d1f1238268f6547b9",
+    "title": "Trump orders federal cybersecurity review as AI-fueled attacks hit states",
+    "category": "politics",
+    "sent_at": "2026-12-13T08:28:25.963506+00:00"
+  },
+  {
+    "id": "989a669eddc75f200f9d",
+    "title": "Supreme Court temporarily halts order that could restore deportation protections for Venezuelans",
+    "category": "politics",
+    "sent_at": "2026-12-13T08:28:25.963506+00:00"
+  },
+  {
+    "id": "826a48a736c491f246e9",
+    "title": "Box Office: ‘Zero A.D.: The Birth of Christ’ Lands at No. 1 With $6.28 Million, Overtaking ‘The Hunger Games: Sunrise on the Reaping’ on Friday",
+    "category": "entertainment",
+    "sent_at": "2026-12-13T08:28:25.963506+00:00"
+  },
+  {
+    "id": "3c0dfe4adc743ad6f4f7",
+    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+    "category": "technology",
+    "sent_at": "2026-12-13T08:28:25.963506+00:00"
+  },
+  {
+    "id": "145f5dd3b2f3ae577dae",
+    "title": "OpenAI’s new water and power numbers are missing the big picture",
+    "category": "technology",
+    "sent_at": "2026-12-13T08:28:25.963506+00:00"
+  },
+  {
+    "id": "6cdfccfe5e211bc722cc",
+    "title": "Researchers derailed AI cyberattacks with video games",
+    "category": "gaming",
+    "sent_at": "2026-12-13T08:28:25.963506+00:00"
+  },
+  {
+    "id": "4e601e34729012ec8668",
+    "title": "Jamie Newton Dies: ‘Survivor: Guatemala’ Contestant Was 45",
+    "category": "obituaries",
+    "sent_at": "2026-12-13T08:28:25.963506+00:00"
+  },
+  {
+    "id": "6dc03e31c367ccdc2a95",
+    "title": "Jamie Newton, Former ‘Survivor’ Player, Dies at 45",
+    "category": "obituaries",
+    "sent_at": "2026-12-13T08:28:25.963506+00:00"
+  },
+  {
+    "id": "80ee307213b96de75258",
+    "title": "Caltech Researchers Develop New Cancer Therapeutic System That Detects and Kills Tumor Cells",
+    "category": "local",
+    "sent_at": "2026-12-13T08:28:25.963506+00:00"
   }
 ]
