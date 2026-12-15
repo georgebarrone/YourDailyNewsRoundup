@@ -1,125 +1,5 @@
 [
   {
-    "id": "b35042356bf7a80acb00",
-    "title": "As search traffic dries up, Reddit announces it’s shifting to a logged-in experience",
-    "category": "technology",
-    "sent_at": "2026-10-29T23:13:35.699087+00:00"
-  },
-  {
-    "id": "567edd28b7d0f4f79f41",
-    "title": "‘PUBG’ Live-Action Series From Donald Glover, Stephen Glover in Development at Netflix",
-    "category": "gaming",
-    "sent_at": "2026-10-29T23:13:35.699087+00:00"
-  },
-  {
-    "id": "ffda6d1333eb29607992",
-    "title": "Patrick Stewart has died at age 86",
-    "category": "obituaries",
-    "sent_at": "2026-10-29T23:13:35.699087+00:00"
-  },
-  {
-    "id": "c1bf325a9f4c7e1b08a3",
-    "title": "Patrick Stewart Dies: Marvel, Kevin Feige Praise ‘X-Men’ Icon For Bringing ‘Charles Xavier to Life With Grace, Intelligence and Humanity’",
-    "category": "obituaries",
-    "sent_at": "2026-10-29T23:13:35.699087+00:00"
-  },
-  {
-    "id": "31ed398699f22f65e0b9",
-    "title": "Star Trek and X-Men Icon Patrick Stewart Dies at 86",
-    "category": "obituaries",
-    "sent_at": "2026-10-29T23:13:35.699087+00:00"
-  },
-  {
-    "id": "5229178591e013ae66fa",
-    "title": "OpenAI-backed Thrive Holdings acquires ADT",
-    "category": "technology",
-    "sent_at": "2026-10-29T23:13:35.699087+00:00"
-  },
-  {
-    "id": "e7bf9d7de5320c17fbcd",
-    "title": "GM to pay $220 million to resolve claims it sold driving habits data",
-    "category": "technology",
-    "sent_at": "2026-10-29T23:13:35.699087+00:00"
-  },
-  {
-    "id": "5edb26362daf4b2a7dab",
-    "title": "GM reaches $220M settlement over selling drivers’ private data",
-    "category": "technology",
-    "sent_at": "2026-10-29T23:13:35.699087+00:00"
-  },
-  {
-    "id": "487d365550b427d96388",
-    "title": "‘Monarch: Legacy of Monsters’ Eyes Season 3 Renewal at Apple TV With New Writers, Showrunner",
-    "category": "entertainment",
-    "sent_at": "2026-10-29T23:13:35.699087+00:00"
-  },
-  {
-    "id": "96588296cb501d3f64cc",
-    "title": "At Caltech, a New Leader With Scientific Curiosity as Vast as the Sky",
-    "category": "local",
-    "sent_at": "2026-10-30T22:55:42.679036+00:00"
-  },
-  {
-    "id": "8e9b38ccb07853a265bb",
-    "title": "Pasadena Researchers Help Date Ancient Mars Meteorite and Trace Water’s History",
-    "category": "local",
-    "sent_at": "2026-10-30T22:55:42.679036+00:00"
-  },
-  {
-    "id": "717a034d17eb960632ab",
-    "title": "PUSD Says It Filed Design Application for 110-Unit Employee Housing Project",
-    "category": "local",
-    "sent_at": "2026-10-30T22:55:42.679036+00:00"
-  },
-  {
-    "id": "19e165434dce2f894173",
-    "title": "Appeals court rejects Justice Department request for California to set aside disputed ballots",
-    "category": "politics",
-    "sent_at": "2026-10-30T22:55:42.679036+00:00"
-  },
-  {
-    "id": "cadb6702a0986f3995af",
-    "title": "9th Circuit again denies Trump administration request to block 20,000 California ballots",
-    "category": "politics",
-    "sent_at": "2026-10-30T22:55:42.679036+00:00"
-  },
-  {
-    "id": "1956b15a16b79552c6cb",
-    "title": "G20 'family photo' cancelled after protests over presence of Russian minister",
-    "category": "politics",
-    "sent_at": "2026-10-30T22:55:42.679036+00:00"
-  },
-  {
-    "id": "7979d4768d2f8d753e81",
-    "title": "WATCH: Rubio welcomes G20 foreign ministers to Atlanta at 'critical moment'",
-    "category": "politics",
-    "sent_at": "2026-10-30T22:55:42.679036+00:00"
-  },
-  {
-    "id": "35798147bbd4f052ac88",
-    "title": "Manhunt under way after Toronto CEO and family violently attacked in home invasion",
-    "category": "politics",
-    "sent_at": "2026-10-30T22:55:42.679036+00:00"
-  },
-  {
-    "id": "998b5911ebd16711c656",
-    "title": "‘Criminal Minds: Evolution’ To End With Season 20 On Paramount+",
-    "category": "entertainment",
-    "sent_at": "2026-10-30T22:55:42.679036+00:00"
-  },
-  {
-    "id": "1fe28a523ccc24fc1242",
-    "title": "‘Criminal Minds: Evolution’ to End With Season 20 at Paramount+",
-    "category": "entertainment",
-    "sent_at": "2026-10-30T22:55:42.679036+00:00"
-  },
-  {
-    "id": "a3be24bc671155dd5409",
-    "title": "‘Big Little Lies’ Season 3 Production Kicked Off This Week — For One Day Only (EXCLUSIVE)",
-    "category": "entertainment",
-    "sent_at": "2026-10-30T22:55:42.679036+00:00"
-  },
-  {
     "id": "0f8601849857ac880c5e",
     "title": "HBO’s ‘Big Little Lies’ Kicks Off Production On Season 3, Sort Of",
     "category": "entertainment",
@@ -4498,5 +4378,125 @@
     "title": "Supervisors Vote Tuesday on New Limits for County Employees’ Help to Immigration Agents",
     "category": "local",
     "sent_at": "2026-12-14T08:57:48.658404+00:00"
+  },
+  {
+    "id": "a5aff825ab2cedd82d1d",
+    "title": "Organ procurement group OneLegacy to be shut down",
+    "category": "local",
+    "sent_at": "2026-12-15T15:08:27.851579+00:00"
+  },
+  {
+    "id": "54824b90474d0dbd7b73",
+    "title": "15 bodies found in U-Haul truck left idling in Torrance; no signs of foul play, police say",
+    "category": "local",
+    "sent_at": "2026-12-15T15:08:27.851579+00:00"
+  },
+  {
+    "id": "5b6190ea4c82fe4e6025",
+    "title": "Teachers to Rally Outside Schools Tuesday, Two Days Before Scheduled Contract Talks PUSD",
+    "category": "local",
+    "sent_at": "2026-12-15T15:08:27.851579+00:00"
+  },
+  {
+    "id": "8225c3cd04e56e57f993",
+    "title": "Judge throws out classified leak case against former FBI boss James Comey",
+    "category": "politics",
+    "sent_at": "2026-12-15T15:08:27.851579+00:00"
+  },
+  {
+    "id": "d488dee4670095d87f0f",
+    "title": "Judge dismisses classified leak case against ex-FBI director James Comey",
+    "category": "entertainment",
+    "sent_at": "2026-12-15T15:08:27.851579+00:00"
+  },
+  {
+    "id": "bcd2ad0f5605a7c3a0f6",
+    "title": "Judge dismisses classified leak case against former FBI director James Comey",
+    "category": "entertainment",
+    "sent_at": "2026-12-15T15:08:27.851579+00:00"
+  },
+  {
+    "id": "acf191907a847bde4456",
+    "title": "US Supreme Court allows laws requiring schools to display the Ten Commandments",
+    "category": "politics",
+    "sent_at": "2026-12-15T15:08:27.851579+00:00"
+  },
+  {
+    "id": "efb25b895ac688940c3a",
+    "title": "Supreme Court leaves in place laws requiring Ten Commandments in public schools",
+    "category": "politics",
+    "sent_at": "2026-12-15T15:08:27.851579+00:00"
+  },
+  {
+    "id": "dd9d2cbeba63d39ce97c",
+    "title": "US signs trade deals with Vietnam and India at G20",
+    "category": "politics",
+    "sent_at": "2026-12-15T15:08:27.851579+00:00"
+  },
+  {
+    "id": "fda2fb5159dd7c55d579",
+    "title": "WATCH: U.S. and India sign trade deal at G20 summit, but details are scarce",
+    "category": "politics",
+    "sent_at": "2026-12-15T15:08:27.851579+00:00"
+  },
+  {
+    "id": "f1536ed551260a861b85",
+    "title": "‘Narnia: The Magician’s Nephew’ Trailer: Greta Gerwig’s Punk Rock Adaptation Of The C. S. Lewis Classic",
+    "category": "entertainment",
+    "sent_at": "2026-12-15T15:08:27.851579+00:00"
+  },
+  {
+    "id": "235a666b957b003021c9",
+    "title": "A majestic Aslan is front and center in new Magician's Nephew trailer",
+    "category": "entertainment",
+    "sent_at": "2026-12-15T15:08:27.851579+00:00"
+  },
+  {
+    "id": "c6c77b846837c28ceca9",
+    "title": "‘Narnia: The Magician’s Nephew’ Trailer: Meryl Streep’s Aslan Voice and Full Look Is Revealed",
+    "category": "entertainment",
+    "sent_at": "2026-12-15T15:08:27.851579+00:00"
+  },
+  {
+    "id": "d6f2a3d20e03455f0799",
+    "title": "Keke Palmer to Host SAG-AFTRA’s Actor Awards",
+    "category": "entertainment",
+    "sent_at": "2026-12-15T15:08:27.851579+00:00"
+  },
+  {
+    "id": "03156dc8f4783bbc59d3",
+    "title": "Keke Palmer Tapped To Host SAG-AFTRA’s Actor Awards Ceremony On Netflix",
+    "category": "entertainment",
+    "sent_at": "2026-12-15T15:08:27.851579+00:00"
+  },
+  {
+    "id": "601c0ea36790d3218bd2",
+    "title": "Apple begins shipping Mac Minis assembled in Houston",
+    "category": "technology",
+    "sent_at": "2026-12-15T15:08:27.851579+00:00"
+  },
+  {
+    "id": "e8aec8596e2adba2a4de",
+    "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
+    "category": "technology",
+    "sent_at": "2026-12-15T15:08:27.851579+00:00"
+  },
+  {
+    "id": "8525ee1aac513bea4fc3",
+    "title": "Kodiak launches daily driverless freight runs in Texas",
+    "category": "technology",
+    "sent_at": "2026-12-15T15:08:27.851579+00:00"
+  },
+  {
+    "id": "6734d3ea174b226b4bb6",
+    "title": "Nintendo Officially Announces First Nintendo Direct of 2027",
+    "category": "gaming",
+    "sent_at": "2026-12-15T15:08:27.851579+00:00"
+  },
+  {
+    "id": "0ac0e5c018375b08bb83",
+    "title": "South Africa's poet laureate Wally Serote dies aged 82",
+    "category": "obituaries",
+    "sent_at": "2026-12-15T15:08:27.851579+00:00"
   }
 ]
