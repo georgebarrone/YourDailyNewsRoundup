@@ -1,77 +1,5 @@
 [
   {
-    "id": "0f8601849857ac880c5e",
-    "title": "HBO’s ‘Big Little Lies’ Kicks Off Production On Season 3, Sort Of",
-    "category": "entertainment",
-    "sent_at": "2026-10-30T22:55:42.679036+00:00"
-  },
-  {
-    "id": "b9ee8bb30716fa37b159",
-    "title": "Google’s satellite AI server transmits its first response to Earth",
-    "category": "technology",
-    "sent_at": "2026-10-30T22:55:42.679036+00:00"
-  },
-  {
-    "id": "7a24eca35f77e86d873f",
-    "title": "The biggest names in AI are backing a new way to opt out of scraping",
-    "category": "technology",
-    "sent_at": "2026-10-30T22:55:42.679036+00:00"
-  },
-  {
-    "id": "c173e6c9ef49519ba9ad",
-    "title": "Sir Patrick Stewart obituary",
-    "category": "obituaries",
-    "sent_at": "2026-10-30T22:55:42.679036+00:00"
-  },
-  {
-    "id": "78a59c3a86f90f383e87",
-    "title": "Oh captain, our captain: Ars staff remembers Patrick Stewart",
-    "category": "technology",
-    "sent_at": "2026-10-30T22:55:42.679036+00:00"
-  },
-  {
-    "id": "5a5ce8b133ad1570408d",
-    "title": "What is Lewy body dementia? About the condition Patrick Stewart had",
-    "category": "local",
-    "sent_at": "2026-10-30T22:55:42.679036+00:00"
-  },
-  {
-    "id": "6cccbf337beb1e26041a",
-    "title": "Susan Saint James obituary",
-    "category": "obituaries",
-    "sent_at": "2026-10-30T22:55:42.679036+00:00"
-  },
-  {
-    "id": "19d5486f71a965f8814b",
-    "title": "FEMA Upholds Funding Denial for Eaton Fire Survivors Case Management",
-    "category": "local",
-    "sent_at": "2026-10-31T22:25:46.492522+00:00"
-  },
-  {
-    "id": "b059e02e13fefa563384",
-    "title": "12 More Vote Centers Open in Altadena and Pasadena on Saturday",
-    "category": "local",
-    "sent_at": "2026-10-31T22:25:46.492522+00:00"
-  },
-  {
-    "id": "cb7d54cfb05fc1f6c8a7",
-    "title": "Eastbound Altadena Drive Closure Expected to Last at Least Four Weeks",
-    "category": "local",
-    "sent_at": "2026-10-31T22:25:46.492522+00:00"
-  },
-  {
-    "id": "4618d5a2c3ac81825fe3",
-    "title": "Justice Dept. sent subpoenas to L.A. election officials. What that means and what happens next",
-    "category": "politics",
-    "sent_at": "2026-10-31T22:25:46.492522+00:00"
-  },
-  {
-    "id": "56275b05fb77f2ca55cd",
-    "title": "Judge dismisses Trump suit against Wall Street Journal over Epstein birthday letter",
-    "category": "politics",
-    "sent_at": "2026-10-31T22:25:46.492522+00:00"
-  },
-  {
     "id": "c4be8a86a27201ba5cdd",
     "title": "US approves sale of 500 Patriot missiles to Ukraine",
     "category": "politics",
@@ -4498,5 +4426,77 @@
     "title": "South Africa's poet laureate Wally Serote dies aged 82",
     "category": "obituaries",
     "sent_at": "2026-12-15T15:08:27.851579+00:00"
+  },
+  {
+    "id": "c24ded16a8201cc0dfd5",
+    "title": "L.A.'s beloved Last Bookstore says it's running out of money, asks for help to avoid closure",
+    "category": "local",
+    "sent_at": "2026-12-16T09:10:38.085844+00:00"
+  },
+  {
+    "id": "6365fefb447882bed2a6",
+    "title": "28 sets of human remains found inside U-Haul in Torrance, almost double initial estimate",
+    "category": "local",
+    "sent_at": "2026-12-16T09:10:38.085844+00:00"
+  },
+  {
+    "id": "fbbec4791d3a1766a701",
+    "title": "Public Defender, ACLU Coalition Urge County District Attorney Hochman To Stop Seeking Death Sentences",
+    "category": "local",
+    "sent_at": "2026-12-16T09:10:38.085844+00:00"
+  },
+  {
+    "id": "c655fc2ed56bd57c39ff",
+    "title": "Board of Supervisors Backs Bill to Expand Federal Funding of Mental Health Care",
+    "category": "politics",
+    "sent_at": "2026-12-16T09:10:38.085844+00:00"
+  },
+  {
+    "id": "cc65c46205f0bdd8784c",
+    "title": "Grand jury refused to indict Comey in classified leak case, prosecutor says",
+    "category": "politics",
+    "sent_at": "2026-12-16T09:10:38.085844+00:00"
+  },
+  {
+    "id": "d554f614b430e1ad9c93",
+    "title": "US immigration agent charged with murder over Alex Pretti shooting",
+    "category": "politics",
+    "sent_at": "2026-12-16T09:10:38.085844+00:00"
+  },
+  {
+    "id": "ab546075fe29a37cfcc9",
+    "title": "The New York Times reaches AI licensing deal with Google",
+    "category": "technology",
+    "sent_at": "2026-12-16T09:10:38.085844+00:00"
+  },
+  {
+    "id": "30311b347e62b076f39f",
+    "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+    "category": "technology",
+    "sent_at": "2026-12-16T09:10:38.085844+00:00"
+  },
+  {
+    "id": "2399f0aa112fe230c866",
+    "title": "‘Lost Records: Bloom & Rage’ TV Series in the Works at Warner Bros. From Lee Toland Krieger, Story Kitchen (EXCLUSIVE)",
+    "category": "gaming",
+    "sent_at": "2026-12-16T09:10:38.085844+00:00"
+  },
+  {
+    "id": "04b09a4961c748038092",
+    "title": "Jeremy Conway obituary",
+    "category": "obituaries",
+    "sent_at": "2026-12-16T09:10:38.085844+00:00"
+  },
+  {
+    "id": "ee96f570817b7cefb72f",
+    "title": "Pasadena Health Officials Warn Against Foraging Wild Mushrooms After El Niño Rains",
+    "category": "local",
+    "sent_at": "2026-12-16T09:10:38.085844+00:00"
+  },
+  {
+    "id": "1b7cc9230abd8849e58d",
+    "title": "National Charity League Brings Its First Float to the Rose Parade",
+    "category": "local",
+    "sent_at": "2026-12-16T09:10:38.085844+00:00"
   }
 ]
