@@ -1,131 +1,5 @@
 [
   {
-    "id": "c4be8a86a27201ba5cdd",
-    "title": "US approves sale of 500 Patriot missiles to Ukraine",
-    "category": "politics",
-    "sent_at": "2026-10-31T22:25:46.492522+00:00"
-  },
-  {
-    "id": "2998741d41ca76810f22",
-    "title": "Judge orders 3 taxpayer-funded Trump administration ads to be pulled from TV, social media",
-    "category": "entertainment",
-    "sent_at": "2026-10-31T22:25:46.492522+00:00"
-  },
-  {
-    "id": "e625b621cbfd11243292",
-    "title": "Binance CEO says 90 percent of stolen assets have been ‘replenished’",
-    "category": "technology",
-    "sent_at": "2026-10-31T22:25:46.492522+00:00"
-  },
-  {
-    "id": "74a96efb8296e74574c0",
-    "title": "Happy Pikmin Day Eve",
-    "category": "gaming",
-    "sent_at": "2026-10-31T22:25:46.492522+00:00"
-  },
-  {
-    "id": "85f653f3521568164952",
-    "title": "Indian Filmmaker Sanjay Gupta Dies: ‘Kaante’ Director Was 57",
-    "category": "obituaries",
-    "sent_at": "2026-10-31T22:25:46.492522+00:00"
-  },
-  {
-    "id": "6200de93239ad6cb2615",
-    "title": "Unbeaten UCLA to Face Nevada at Pasadena Rose Bowl on Halloween",
-    "category": "local",
-    "sent_at": "2026-10-31T22:25:46.492522+00:00"
-  },
-  {
-    "id": "1b47e17c142f4cb06bd3",
-    "title": "Where the Living Remembered the Dead, Pasadena Celebrated With Flowers and Song",
-    "category": "local",
-    "sent_at": "2026-10-31T22:25:46.492522+00:00"
-  },
-  {
-    "id": "8dc546fb24a959680376",
-    "title": "L.A. to decide whether to stay the course with Mayor Bass or vote for change with Raman",
-    "category": "local",
-    "sent_at": "2026-11-01T23:32:23.053148+00:00"
-  },
-  {
-    "id": "04c37f0e05b2d4598b82",
-    "title": "Woman killed by LAPD patrol car responding to Halloween party call",
-    "category": "local",
-    "sent_at": "2026-11-01T23:32:23.053148+00:00"
-  },
-  {
-    "id": "404b0e779ac5983d29c1",
-    "title": "JPL Researchers Focus on Tiny Mars Dust Sticking to Spacesuit Materials",
-    "category": "local",
-    "sent_at": "2026-11-01T23:32:23.053148+00:00"
-  },
-  {
-    "id": "90310dab04ec3a54c435",
-    "title": "Connecticut Sen. Chris Murphy is in the hospital after having a stroke, his office says",
-    "category": "politics",
-    "sent_at": "2026-11-01T23:32:23.053148+00:00"
-  },
-  {
-    "id": "4508c72b919511874191",
-    "title": "Connecticut Senator Chris Murphy is hospitalized with a stroke",
-    "category": "politics",
-    "sent_at": "2026-11-01T23:32:23.053148+00:00"
-  },
-  {
-    "id": "0acbc0ede9c6ec9fe234",
-    "title": "Haley Stevens endorses GOP candidate in Michigan Senate race, spurning Abdul El-Sayed",
-    "category": "politics",
-    "sent_at": "2026-11-01T23:32:23.053148+00:00"
-  },
-  {
-    "id": "21415126850b8b727581",
-    "title": "El-Sayed's primary opponent stuns Democrats by endorsing Republican opponent in Michigan Senate race",
-    "category": "politics",
-    "sent_at": "2026-11-01T23:32:23.053148+00:00"
-  },
-  {
-    "id": "d3f7d1e5f61ff83c2dc5",
-    "title": "Democrat endorses Republican candidate in key Michigan Senate race as party spat erupts",
-    "category": "politics",
-    "sent_at": "2026-11-01T23:32:23.053148+00:00"
-  },
-  {
-    "id": "b192a5a37889615063b1",
-    "title": "Judge tosses Trump's attempt to block Alaska Senate results if GOP incumbent loses",
-    "category": "politics",
-    "sent_at": "2026-11-01T23:32:23.053148+00:00"
-  },
-  {
-    "id": "f93a69e013edde94f112",
-    "title": "Judge dismisses lawsuit seeking to block certification of Alaska Senate race if GOP incumbent loses",
-    "category": "politics",
-    "sent_at": "2026-11-01T23:32:23.053148+00:00"
-  },
-  {
-    "id": "54b48fe33b333a558ba0",
-    "title": "Alaska Senate candidate denies knowing about alleged plot to put two Dan Sullivans on ballot",
-    "category": "politics",
-    "sent_at": "2026-11-01T23:32:23.053148+00:00"
-  },
-  {
-    "id": "f5a1f3c77fe7a7d81ff2",
-    "title": "‘Godzilla Minus Zero’ Crashes Into Tokyo Film Festival With Stars Ryunosuke Kamiki, Minami Hamabe in Tow",
-    "category": "entertainment",
-    "sent_at": "2026-11-01T23:32:23.053148+00:00"
-  },
-  {
-    "id": "e521e8be4198719165ca",
-    "title": "North Korea linked to massive Binance crypto heist",
-    "category": "technology",
-    "sent_at": "2026-11-01T23:32:23.053148+00:00"
-  },
-  {
-    "id": "35ed5b8f564eb89821de",
-    "title": "Binance resumes withdrawals following $6.3 billion breach",
-    "category": "technology",
-    "sent_at": "2026-11-01T23:32:23.053148+00:00"
-  },
-  {
     "id": "dd8ec44c2a87c5d04685",
     "title": "NASA hopes the commercial space industry can help save Hubble",
     "category": "technology",
@@ -4498,5 +4372,131 @@
     "title": "National Charity League Brings Its First Float to the Rose Parade",
     "category": "local",
     "sent_at": "2026-12-16T09:10:38.085844+00:00"
+  },
+  {
+    "id": "ad819597d0f2c7cbcf64",
+    "title": "Judge rules evidence against Edison in Eaton fire doesn't support punitive damages",
+    "category": "local",
+    "sent_at": "2026-12-17T23:30:31.133427+00:00"
+  },
+  {
+    "id": "cf490a8c4051884808b4",
+    "title": "Lynwood’s Suja Lowenthal Tapped to Become Pasadena’s Next City Manager",
+    "category": "local",
+    "sent_at": "2026-12-17T23:30:31.133427+00:00"
+  },
+  {
+    "id": "3dea3702ede1f69ada5e",
+    "title": "Stepping Stone to Amino Acids Found on Titan",
+    "category": "local",
+    "sent_at": "2026-12-17T23:30:31.133427+00:00"
+  },
+  {
+    "id": "9374cdb7d994739d1375",
+    "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+    "category": "politics",
+    "sent_at": "2026-12-17T23:30:31.133427+00:00"
+  },
+  {
+    "id": "26e3007ebd5c95df85a8",
+    "title": "Epstein files bill becomes law after Senate and House swiftly override Trump's veto",
+    "category": "politics",
+    "sent_at": "2026-12-17T23:30:31.133427+00:00"
+  },
+  {
+    "id": "743fa629a6e7d525239e",
+    "title": "Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law",
+    "category": "politics",
+    "sent_at": "2026-12-17T23:30:31.133427+00:00"
+  },
+  {
+    "id": "67e19ec4d6aafe2d62bb",
+    "title": "Congress found a guy they’re madder at than Jensen Huang",
+    "category": "politics",
+    "sent_at": "2026-12-17T23:30:31.133427+00:00"
+  },
+  {
+    "id": "83ac0e85f5698d3f949c",
+    "title": "Sen. Cortez Masto says Commerce Secretary Lutnick failed to enforce U.S. export laws",
+    "category": "politics",
+    "sent_at": "2026-12-17T23:30:31.133427+00:00"
+  },
+  {
+    "id": "af59e06921b7e3111ecb",
+    "title": "WATCH: Lutnick 'hurting' Trump and the U.S., Sen. Kennedy says",
+    "category": "politics",
+    "sent_at": "2026-12-17T23:30:31.133427+00:00"
+  },
+  {
+    "id": "eb4a05b4364d5a9ff9c3",
+    "title": "US population grows at lowest rate since records began, as more people leave than enter",
+    "category": "politics",
+    "sent_at": "2026-12-17T23:30:31.133427+00:00"
+  },
+  {
+    "id": "dec540d7582bb1c816b0",
+    "title": "In 'historic shift,' U.S. population growth slows dramatically, census finds",
+    "category": "local",
+    "sent_at": "2026-12-17T23:30:31.133427+00:00"
+  },
+  {
+    "id": "ddd84a515280649b2e06",
+    "title": "Netflix will stream the World Cup in 2030 and 2034",
+    "category": "entertainment",
+    "sent_at": "2026-12-17T23:30:31.133427+00:00"
+  },
+  {
+    "id": "2a01fc1c4757decb2674",
+    "title": "Netflix And FIFA Confirm Streaming Exclusive For 2030 And 2034 World Cup Tournaments",
+    "category": "entertainment",
+    "sent_at": "2026-12-17T23:30:31.133427+00:00"
+  },
+  {
+    "id": "2c2a4515aed742080acb",
+    "title": "Netflix Announces FIFA Men’s World Cup Deal; 2030 and 2034 Tournaments to Stream on All Subscriber Tiers in U.S.",
+    "category": "entertainment",
+    "sent_at": "2026-12-17T23:30:31.133427+00:00"
+  },
+  {
+    "id": "6a7e13fedbf3191f9d3c",
+    "title": "Eddie Murphy Drama Series ‘The Chairman’ Ordered at Peacock; Guy Ritchie to Direct, John-Henry Butterworth & Georgia Lee Board as Showrunners",
+    "category": "entertainment",
+    "sent_at": "2026-12-17T23:30:31.133427+00:00"
+  },
+  {
+    "id": "73def18a08bf9c8431d5",
+    "title": "Eddie Murphy’s ‘The Chairman’ Gets Peacock Series Order As John-Henry Butterworth & Georgia Lee Take Over As Drama’s Showrunners; Guy Ritchie Newly Aboard As Director-EP",
+    "category": "entertainment",
+    "sent_at": "2026-12-17T23:30:31.133427+00:00"
+  },
+  {
+    "id": "80cc93c197182272a2f4",
+    "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+    "category": "technology",
+    "sent_at": "2026-12-17T23:30:31.133427+00:00"
+  },
+  {
+    "id": "7229c1f3964c7c45827c",
+    "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+    "category": "technology",
+    "sent_at": "2026-12-17T23:30:31.133427+00:00"
+  },
+  {
+    "id": "f2d3d0c9b27708960274",
+    "title": "Marva Nabili, Iranian American Director of ‘The Sealed Soil,’ Dies at 85",
+    "category": "obituaries",
+    "sent_at": "2026-12-17T23:30:31.133427+00:00"
+  },
+  {
+    "id": "2fd6613c40749ea8ab22",
+    "title": "Jurassic World Director Officially Tackles Attack on Titan Movie",
+    "category": "entertainment",
+    "sent_at": "2026-12-17T23:30:31.133427+00:00"
+  },
+  {
+    "id": "473b187512be557ef1a3",
+    "title": "J.A. Bayona To Direct & Produce Feature Take Of Manga Series ‘Attack On Titan’ For Warner Bros",
+    "category": "entertainment",
+    "sent_at": "2026-12-17T23:30:31.133427+00:00"
   }
 ]
