@@ -1,137 +1,5 @@
 [
   {
-    "id": "8b4b36db92245198336e",
-    "title": "Democratic socialist Nithya Raman defeats Los Angeles Mayor Karen Bass in upset",
-    "category": "local",
-    "sent_at": "2026-11-07T00:02:55.120085+00:00"
-  },
-  {
-    "id": "04792174f7eb75ca9775",
-    "title": "Arellano: L.A. voters went bold by choosing Raman as mayor. Let's hope she stays bold",
-    "category": "local",
-    "sent_at": "2026-11-07T00:02:55.120085+00:00"
-  },
-  {
-    "id": "cae346c3e0e30e55c023",
-    "title": "Death Sentences in Pasadena Halloween Murders Included in Newsom’s Sweeping Clemency Order",
-    "category": "local",
-    "sent_at": "2026-11-07T00:02:55.120085+00:00"
-  },
-  {
-    "id": "4d72631bc23c8d68d0e6",
-    "title": "Geoff Baum Returning to the Pasadena City College Board of Trustees",
-    "category": "local",
-    "sent_at": "2026-11-07T00:02:55.120085+00:00"
-  },
-  {
-    "id": "7e32a2368d1352619397",
-    "title": "What Trump picking Stephen Miller for chief of staff signals about his agenda",
-    "category": "politics",
-    "sent_at": "2026-11-07T00:02:55.120085+00:00"
-  },
-  {
-    "id": "6b71a1777abc800daec3",
-    "title": "Stephen Miller replaces Susie Wiles as White House chief of staff",
-    "category": "politics",
-    "sent_at": "2026-11-07T00:02:55.120085+00:00"
-  },
-  {
-    "id": "b536f0d70a37338ced68",
-    "title": "Trump names Stephen Miller as new White House chief of staff",
-    "category": "politics",
-    "sent_at": "2026-11-07T00:02:55.120085+00:00"
-  },
-  {
-    "id": "5dfd594ed5aeff85df3b",
-    "title": "‘Hunger Games: Sunrise On The Reaping’ Getting Hot With $80M+ Opening Floor, Presales Ahead Of ‘Wicked’ – Box Office Update",
-    "category": "entertainment",
-    "sent_at": "2026-11-07T00:02:55.120085+00:00"
-  },
-  {
-    "id": "5f1ee73a30e41674f634",
-    "title": "Amazon is now making a Melania Trump TV series",
-    "category": "entertainment",
-    "sent_at": "2026-11-07T00:02:55.120085+00:00"
-  },
-  {
-    "id": "ff764c5f1910d61d8703",
-    "title": "Why Does Amazon Want a TV Show Starring Melania Trump?",
-    "category": "entertainment",
-    "sent_at": "2026-11-07T00:02:55.120085+00:00"
-  },
-  {
-    "id": "6c7191a9daddd0328837",
-    "title": "OpenAI valued at $1.25 trillion, as rival Anthropic nears its IPO",
-    "category": "technology",
-    "sent_at": "2026-11-07T00:02:55.120085+00:00"
-  },
-  {
-    "id": "d9d8ed120c50cfe24ebb",
-    "title": "OpenAI reportedly raises an additional $11 billion at a $1.25 trillion valuation",
-    "category": "technology",
-    "sent_at": "2026-11-07T00:02:55.120085+00:00"
-  },
-  {
-    "id": "a7e1415152c9585b8d71",
-    "title": "China reportedly recruited AI exec to spy on Jensen Huang",
-    "category": "technology",
-    "sent_at": "2026-11-07T00:02:55.120085+00:00"
-  },
-  {
-    "id": "c48a8f7fb51281468353",
-    "title": "Jay Rockefeller, former West Virginia governor and U.S. senator, dies at 89",
-    "category": "obituaries",
-    "sent_at": "2026-11-07T00:02:55.120085+00:00"
-  },
-  {
-    "id": "e1ef3a016531e4e2b347",
-    "title": "Paul Howard, Son of Moe Howard of The Three Stooges, Dies at 91",
-    "category": "obituaries",
-    "sent_at": "2026-11-07T00:02:55.120085+00:00"
-  },
-  {
-    "id": "48b4b9ec037391f7bda5",
-    "title": "Paul Howard, Son of Moe Howard of The Three Stooges, Dies at 91",
-    "category": "obituaries",
-    "sent_at": "2026-11-07T00:02:55.120085+00:00"
-  },
-  {
-    "id": "cafaf63df99bfea1dd2a",
-    "title": "David Del Valle, Admired Historian of Horror Films, Dies at 77",
-    "category": "obituaries",
-    "sent_at": "2026-11-07T00:02:55.120085+00:00"
-  },
-  {
-    "id": "be0d244e6c42ca1af25a",
-    "title": "D.A. won't charge L.A. anti-gang worker Skipp Townsend — but his son now faces a murder case",
-    "category": "local",
-    "sent_at": "2026-11-07T00:02:55.120085+00:00"
-  },
-  {
-    "id": "37408372237386dccb1c",
-    "title": "South LA Anti-Gang Activist With Ties to Pasadena Arrested",
-    "category": "local",
-    "sent_at": "2026-11-07T00:02:55.120085+00:00"
-  },
-  {
-    "id": "61218740cbad4afa7f55",
-    "title": "Pasadena City Council, Supervisor Barger to Discuss Homelessness and Measure ER Funding Monday",
-    "category": "local",
-    "sent_at": "2026-11-07T23:35:32.272316+00:00"
-  },
-  {
-    "id": "c3c29daa40de592f246e",
-    "title": "Postal Worker Suspected in Pasadena Peacock Attack Pleads Not Guilty",
-    "category": "local",
-    "sent_at": "2026-11-07T23:35:32.272316+00:00"
-  },
-  {
-    "id": "af527ad2af9497972f87",
-    "title": "Altadena Clinic to Connect Fire-Displaced Renters With Housing and Legal Help Saturday",
-    "category": "local",
-    "sent_at": "2026-11-07T23:35:32.272316+00:00"
-  },
-  {
     "id": "78be834f8c7e4d47a924",
     "title": "UFC’s Dana White As White House Press Secretary? Trump Says “Please Take The Job!”",
     "category": "politics",
@@ -4498,5 +4366,137 @@
     "title": "Richard Portnow, Prolific Character Actor Seen on ‘The Sopranos,’ Dies at 79",
     "category": "obituaries",
     "sent_at": "2026-12-22T02:03:31.968808+00:00"
+  },
+  {
+    "id": "ee1c2b30c96f1e62945f",
+    "title": "L.A. to probe Project Homekey, a state program that converts hotels into homeless housing",
+    "category": "local",
+    "sent_at": "2026-12-23T00:20:08.919790+00:00"
+  },
+  {
+    "id": "7912ebb4a100d34e2903",
+    "title": "Sheriff’s Department Patrolling Altadena Urges Holiday Travelers to Lock Up, Keep Plans Off Social Media",
+    "category": "local",
+    "sent_at": "2026-12-23T00:20:08.919790+00:00"
+  },
+  {
+    "id": "69bb46a4437c190d3cdc",
+    "title": "Air Force Confirms Plans for B-2 Flyovers of Rose Parade and Rose Bowl Game on New Year’s Day",
+    "category": "local",
+    "sent_at": "2026-12-23T00:20:08.919790+00:00"
+  },
+  {
+    "id": "cc091239ed23323e38cb",
+    "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+    "category": "politics",
+    "sent_at": "2026-12-23T00:20:08.919790+00:00"
+  },
+  {
+    "id": "b938b1b8dcb25ae4dd30",
+    "title": "Trump's plan to sell Red Cross HQ to his library foundation draws scrutiny",
+    "category": "politics",
+    "sent_at": "2026-12-23T00:20:08.919790+00:00"
+  },
+  {
+    "id": "eda3bf2a39844c24a2d0",
+    "title": "Rep. Jamie Raskin talks about Democrats' plan to stop Red Cross headquarters sale",
+    "category": "politics",
+    "sent_at": "2026-12-23T00:20:08.919790+00:00"
+  },
+  {
+    "id": "048848fb9f5998e96d32",
+    "title": "Get Pardoned Or Die Tryin’: 50 Cent Granted Christmas Clemency By New York Governor",
+    "category": "politics",
+    "sent_at": "2026-12-23T00:20:08.919790+00:00"
+  },
+  {
+    "id": "c73aea902fa58527f1f0",
+    "title": "Rapper 50 Cent pardoned of drug-related crimes he committed at 19",
+    "category": "politics",
+    "sent_at": "2026-12-23T00:20:08.919790+00:00"
+  },
+  {
+    "id": "0ad117fdde420d1af58b",
+    "title": "2 SpaceX shares arrive in millions of Trump Accounts for children",
+    "category": "politics",
+    "sent_at": "2026-12-23T00:20:08.919790+00:00"
+  },
+  {
+    "id": "de728e90fa7509aeda0e",
+    "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
+    "category": "politics",
+    "sent_at": "2026-12-23T00:20:08.919790+00:00"
+  },
+  {
+    "id": "7cf4576b2c714a979f66",
+    "title": "Domestic Box Office Crosses $10B in First Since 2019",
+    "category": "entertainment",
+    "sent_at": "2026-12-23T00:20:08.919790+00:00"
+  },
+  {
+    "id": "e9602bf02378fbeb9b81",
+    "title": "Domestic Box Office Hits $10 Billion for First Time Since COVID",
+    "category": "entertainment",
+    "sent_at": "2026-12-23T00:20:08.919790+00:00"
+  },
+  {
+    "id": "7a05c03c4bf5a0a6f1ce",
+    "title": "Everything We Know About ‘The Pitt’ Season 3 So Far",
+    "category": "entertainment",
+    "sent_at": "2026-12-23T00:20:08.919790+00:00"
+  },
+  {
+    "id": "fe7bc87ef59fe3a7d7d0",
+    "title": "SpaceX makes historic double catch of Starship rocket",
+    "category": "technology",
+    "sent_at": "2026-12-23T00:20:08.919790+00:00"
+  },
+  {
+    "id": "290ba9a262dc214231ef",
+    "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
+    "category": "technology",
+    "sent_at": "2026-12-23T00:20:08.919790+00:00"
+  },
+  {
+    "id": "b6247ea460f3fdc27001",
+    "title": "SpaceX recovered Starship and its booster together for the first time",
+    "category": "technology",
+    "sent_at": "2026-12-23T00:20:08.919790+00:00"
+  },
+  {
+    "id": "873e49fceaef060b3f01",
+    "title": "Kaiser Nurses to Continue Two-Day Strike Over AI Protections",
+    "category": "technology",
+    "sent_at": "2026-12-23T00:20:08.919790+00:00"
+  },
+  {
+    "id": "f646fd11e7d6a317ab19",
+    "title": "Kaiser nurses across California strike over use of AI",
+    "category": "local",
+    "sent_at": "2026-12-23T00:20:08.919790+00:00"
+  },
+  {
+    "id": "5d81ed62815e7af23480",
+    "title": "The US Government Is Officially Suing Roblox",
+    "category": "gaming",
+    "sent_at": "2026-12-23T00:20:08.919790+00:00"
+  },
+  {
+    "id": "9767a819e45b92b62c0d",
+    "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
+    "category": "gaming",
+    "sent_at": "2026-12-23T00:20:08.919790+00:00"
+  },
+  {
+    "id": "ba9cbd0d1dabc4cfcc98",
+    "title": "FTC sues Roblox for allegedly misleading parents about child safety",
+    "category": "gaming",
+    "sent_at": "2026-12-23T00:20:08.919790+00:00"
+  },
+  {
+    "id": "70ce713e75d482658e26",
+    "title": "Rose Bowl Game Opens With Lowest Ticket Prices Among College Football Playoff Quarterfinals",
+    "category": "local",
+    "sent_at": "2026-12-23T00:20:08.919790+00:00"
   }
 ]
