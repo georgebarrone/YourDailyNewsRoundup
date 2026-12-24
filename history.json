@@ -1,113 +1,5 @@
 [
   {
-    "id": "78be834f8c7e4d47a924",
-    "title": "UFC’s Dana White As White House Press Secretary? Trump Says “Please Take The Job!”",
-    "category": "politics",
-    "sent_at": "2026-11-07T23:35:32.272316+00:00"
-  },
-  {
-    "id": "48253ca13a8097945c68",
-    "title": "'Dana, please take the job!' - Trump asks UFC boss to be White House press secretary",
-    "category": "politics",
-    "sent_at": "2026-11-07T23:35:32.272316+00:00"
-  },
-  {
-    "id": "51486d4dc93c6781c09c",
-    "title": "Trump says he's asked UFC's Dana White to be his press secretary",
-    "category": "politics",
-    "sent_at": "2026-11-07T23:35:32.272316+00:00"
-  },
-  {
-    "id": "c221e2b66af6f8e4d385",
-    "title": "Feds move to dismiss case over 20,000 California ballots after Supreme Court denied appeal",
-    "category": "politics",
-    "sent_at": "2026-11-07T23:35:32.272316+00:00"
-  },
-  {
-    "id": "ce2eafd60fd4d91f1d14",
-    "title": "Justice Department drops bid to force California to set aside disputed ballots",
-    "category": "politics",
-    "sent_at": "2026-11-07T23:35:32.272316+00:00"
-  },
-  {
-    "id": "1c9e63e11b6e08066c17",
-    "title": "‘Godzilla Minus Zero’ Is A Box Office Hero With $32M Live-Action Foreign-Language Opening Record – Saturday AM Update",
-    "category": "entertainment",
-    "sent_at": "2026-11-07T23:35:32.272316+00:00"
-  },
-  {
-    "id": "fb5dfd8f9ecd89546470",
-    "title": "‘Godzilla Minus Zero’ Barrels Toward Historic $32M Box Office Launch With ‘Cat in the Hat’ at No. 2",
-    "category": "entertainment",
-    "sent_at": "2026-11-07T23:35:32.272316+00:00"
-  },
-  {
-    "id": "e7123c209c91925c3c24",
-    "title": "Box Office: ‘Godzilla Minus Zero’ Dominates With $14.5 Million on Friday as ‘Cat in the Hat’ Follows With $6 Million",
-    "category": "entertainment",
-    "sent_at": "2026-11-07T23:35:32.272316+00:00"
-  },
-  {
-    "id": "71bad4b00e59f131bcd2",
-    "title": "‘Heated Rivalry’ Hat Trick: Hit Series Filming Season 2, Season 3 And A Movie – The Dish",
-    "category": "entertainment",
-    "sent_at": "2026-11-07T23:35:32.272316+00:00"
-  },
-  {
-    "id": "b521172828d62613029c",
-    "title": "The US let Nvidia sell chips to an empty office in China",
-    "category": "technology",
-    "sent_at": "2026-11-07T23:35:32.272316+00:00"
-  },
-  {
-    "id": "64aea633afaca9aebc44",
-    "title": "Good riddance, Cybertruck!",
-    "category": "technology",
-    "sent_at": "2026-11-07T23:35:32.272316+00:00"
-  },
-  {
-    "id": "b34945a26b5873b0dc51",
-    "title": "Shooting Suspect Died in Pasadena of Self-Inflicted Gunshot Wound, Coroner Reports",
-    "category": "obituaries",
-    "sent_at": "2026-11-07T23:35:32.272316+00:00"
-  },
-  {
-    "id": "b905a673f1b8d8dbbcae",
-    "title": "Richard Lloyd Dies: Guitarist With Influential Punk Pioneers Television Was 75",
-    "category": "obituaries",
-    "sent_at": "2026-11-07T23:35:32.272316+00:00"
-  },
-  {
-    "id": "77285b292c38854cf12c",
-    "title": "Los Angeles County Public Defender, District Attorney Split Over Newsom’s Death Sentence Commutations",
-    "category": "local",
-    "sent_at": "2026-11-08T23:37:03.423997+00:00"
-  },
-  {
-    "id": "c3c2c154b05876f5db51",
-    "title": "Woman accused of starting brush fire in Angeles National Forest during red flag warning",
-    "category": "local",
-    "sent_at": "2026-11-08T23:37:03.423997+00:00"
-  },
-  {
-    "id": "8d39aa698b4aedd2e378",
-    "title": "Native American women made history in tribal, state and federal elections",
-    "category": "politics",
-    "sent_at": "2026-11-08T23:37:03.423997+00:00"
-  },
-  {
-    "id": "792bbeae9dcf11bd7250",
-    "title": "‘Godzilla Minus Zero’ Is King Of The Global Weekend Box Office With $63M, Towers Over ‘Ramayana’s $55M+ WW Opening",
-    "category": "entertainment",
-    "sent_at": "2026-11-08T23:37:03.423997+00:00"
-  },
-  {
-    "id": "b20f69925147aea6c684",
-    "title": "‘Godzilla Minus Zero’ and ‘Ramayana: Rise of a Legend’ Roar at International Box Office",
-    "category": "entertainment",
-    "sent_at": "2026-11-08T23:37:03.423997+00:00"
-  },
-  {
     "id": "cb9d4230db1867e1770f",
     "title": "Godzilla Minus Zero Opening Weekend Box Office Breaks A Foreign-Language Film Records",
     "category": "entertainment",
@@ -4498,5 +4390,113 @@
     "title": "Rose Bowl Game Opens With Lowest Ticket Prices Among College Football Playoff Quarterfinals",
     "category": "local",
     "sent_at": "2026-12-23T00:20:08.919790+00:00"
+  },
+  {
+    "id": "faed6269a13eb9c0faa1",
+    "title": "Pasadena Unified Settles Eaton Fire Claims Against Edison for $132.8 Million",
+    "category": "local",
+    "sent_at": "2026-12-24T00:09:51.210342+00:00"
+  },
+  {
+    "id": "231efe1f1091d50c5abe",
+    "title": "L.A. puts limits on police traffic 'pretext stops' blamed for racial discrimination",
+    "category": "local",
+    "sent_at": "2026-12-24T00:09:51.210342+00:00"
+  },
+  {
+    "id": "7eb69d4bc8c47a16b92a",
+    "title": "'It's outrageous': Trump administration takes away funding from L.A. River revitalization",
+    "category": "local",
+    "sent_at": "2026-12-24T00:09:51.210342+00:00"
+  },
+  {
+    "id": "ef136829e64b3476e554",
+    "title": "Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months",
+    "category": "politics",
+    "sent_at": "2026-12-24T00:09:51.210342+00:00"
+  },
+  {
+    "id": "f99aebdee47e2f3341e4",
+    "title": "US-China trade truce extended by six months",
+    "category": "politics",
+    "sent_at": "2026-12-24T00:09:51.210342+00:00"
+  },
+  {
+    "id": "a79ac44ef2441b996b04",
+    "title": "Federal judge halts Trump administration's plan to deport thousands of Somali refugees",
+    "category": "politics",
+    "sent_at": "2026-12-24T00:09:51.210342+00:00"
+  },
+  {
+    "id": "8ed3715ce73eb002f2be",
+    "title": "WATCH: Trump signs 5-year farm bill to expand ethanol in gasoline and delay SNAP changes",
+    "category": "politics",
+    "sent_at": "2026-12-24T00:09:51.210342+00:00"
+  },
+  {
+    "id": "d3e369fd2065021ec517",
+    "title": "‘Avengers: Doomsday’ Directors Confront Those Deaths and Bad Reviews: ‘People Forget These Are Kids’ Movies’ and Must Appeal to the ‘10-Year-Old in Us’",
+    "category": "entertainment",
+    "sent_at": "2026-12-24T00:09:51.210342+00:00"
+  },
+  {
+    "id": "6b98a1190602a3475c67",
+    "title": "‘Avengers: Doomsday’ Directors Push Back: “People Forget These Are Kids’ Movies”",
+    "category": "entertainment",
+    "sent_at": "2026-12-24T00:09:51.210342+00:00"
+  },
+  {
+    "id": "16e5a4606a74837bd732",
+    "title": "New M. Night Shyamalan Movie Coming In 2028, ‘Animal Friends’ Unscheduled In Warner Bros Release-Date Shuffle",
+    "category": "entertainment",
+    "sent_at": "2026-12-24T00:09:51.210342+00:00"
+  },
+  {
+    "id": "7ff2e58889493717af8e",
+    "title": "‘The Revenge of La Llorona’ Sets May 2027 Release Date, M. Night Shyamalan’s Next Movie Coming in 2028",
+    "category": "entertainment",
+    "sent_at": "2026-12-24T00:09:51.210342+00:00"
+  },
+  {
+    "id": "ee0e106542e1eaa6cf59",
+    "title": "M. Night Shyamalan’s Next Movie Sets 2028 Release From Warner Bros. as Ryan Reynolds’ ‘Animal Friends’ Removed From Calendar",
+    "category": "entertainment",
+    "sent_at": "2026-12-24T00:09:51.210342+00:00"
+  },
+  {
+    "id": "2f709147717782677902",
+    "title": "Tesla delivers its first Cybercab to a private customer",
+    "category": "technology",
+    "sent_at": "2026-12-24T00:09:51.210342+00:00"
+  },
+  {
+    "id": "b1ced047a1e26a5c7919",
+    "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+    "category": "technology",
+    "sent_at": "2026-12-24T00:09:51.210342+00:00"
+  },
+  {
+    "id": "80a48f888933360da5d0",
+    "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+    "category": "technology",
+    "sent_at": "2026-12-24T00:09:51.210342+00:00"
+  },
+  {
+    "id": "32146f0dd6acd87d3469",
+    "title": "A giant of American cinema: the life of Clint Eastwood – video obituary",
+    "category": "obituaries",
+    "sent_at": "2026-12-24T00:09:51.210342+00:00"
+  },
+  {
+    "id": "33c0dfa01d9f2189ef61",
+    "title": "In Memoriam: Clint Eastwood",
+    "category": "technology",
+    "sent_at": "2026-12-24T00:09:51.210342+00:00"
+  },
+  {
+    "id": "cac4b768accaddfb7e29",
+    "title": "Sir Michael Holroyd obituary",
+    "category": "obituaries",
+    "sent_at": "2026-12-24T00:09:51.210342+00:00"
   }
 ]
