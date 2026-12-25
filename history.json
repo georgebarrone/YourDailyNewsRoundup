@@ -1,83 +1,5 @@
 [
   {
-    "id": "69853b9f4ffa8885ae63",
-    "title": "Skydance Q3 Profit Powered By Studios, Streaming",
-    "category": "entertainment",
-    "sent_at": "2026-11-10T02:39:21.525311+00:00"
-  },
-  {
-    "id": "d42aba3b77970fd7d438",
-    "title": "Skydance Details Cost Savings and Plans HBO Max-Paramount+ Bundle in First Post-Deal Earnings Report",
-    "category": "entertainment",
-    "sent_at": "2026-11-10T02:39:21.525311+00:00"
-  },
-  {
-    "id": "a7e9d8e182cbb41f3613",
-    "title": "XYZ Films, CAA Media Finance Ink U.S. Deal With Samuel Goldwyn Films for Dark Comedy ‘Kill Me’ Starring Charlie Day and Allison Williams (EXCLUSIVE)",
-    "category": "entertainment",
-    "sent_at": "2026-11-10T02:39:21.525311+00:00"
-  },
-  {
-    "id": "38ea5b66d259522356b1",
-    "title": "Everything we know so far about the Nvidia spy scandal targeting CEO Jensen Huang",
-    "category": "technology",
-    "sent_at": "2026-11-10T02:39:21.525311+00:00"
-  },
-  {
-    "id": "b76a63ca5ce2b807d13b",
-    "title": "What we know so far about Jensen Huang's affair with suspected Chinese spy",
-    "category": "politics",
-    "sent_at": "2026-11-10T02:39:21.525311+00:00"
-  },
-  {
-    "id": "f92495a36adf21700649",
-    "title": "WATCH: Trump says FBI is looking into Nvidia CEO Jensen Huang's affair with alleged Chinese agent",
-    "category": "politics",
-    "sent_at": "2026-11-10T02:39:21.525311+00:00"
-  },
-  {
-    "id": "a3bc8ca770f44f2d2835",
-    "title": "Anthropic releases new Mythos and Fable models amid RSI concerns",
-    "category": "technology",
-    "sent_at": "2026-11-10T02:39:21.525311+00:00"
-  },
-  {
-    "id": "ea9e2270122931419f9b",
-    "title": "Anthropic launches new Claude Fable and Mythos 5.2 models",
-    "category": "technology",
-    "sent_at": "2026-11-10T02:39:21.525311+00:00"
-  },
-  {
-    "id": "2c3cee7ac8b63f32a79f",
-    "title": "Dolores Huerta obituary",
-    "category": "obituaries",
-    "sent_at": "2026-11-10T02:39:21.525311+00:00"
-  },
-  {
-    "id": "fb7747f09cc75e682b1d",
-    "title": "Dr. Eric Schmidt Elected as Chair of Caltech’s Board of Trustees",
-    "category": "local",
-    "sent_at": "2026-11-10T02:39:21.525311+00:00"
-  },
-  {
-    "id": "4b60e19e46d2ea1bf606",
-    "title": "‘The ‘Burbs’ Ups RJ Cyler to Series Regular For Season 2; Daniel Ezra, Retta, Vincent Kartheiser Set as Recurring Guest Stars (EXCLUSIVE)",
-    "category": "entertainment",
-    "sent_at": "2026-11-10T02:39:21.525311+00:00"
-  },
-  {
-    "id": "f7c12a64596527500bfd",
-    "title": "‘De Gaulle’ Wins Top Prize at American French Film Festival as 30th Anniversary Edition Draws 18,000 Attendees",
-    "category": "entertainment",
-    "sent_at": "2026-11-10T02:39:21.525311+00:00"
-  },
-  {
-    "id": "996afdd692f74c2842b9",
-    "title": "County Approves $59,000 Public Art Project for 10 Altadena Utility Boxes, Barger Says",
-    "category": "local",
-    "sent_at": "2026-11-12T01:52:35.788100+00:00"
-  },
-  {
     "id": "490de74cb07d511e4ddf",
     "title": "Pasadena Route 66 Businesses Face Thursday Deadline for Preservation Grants",
     "category": "local",
@@ -4498,5 +4420,83 @@
     "title": "Emergency declared at smoldering L.A. landfill",
     "category": "local",
     "sent_at": "2026-12-25T00:07:37.142621+00:00"
+  },
+  {
+    "id": "21b4b969a5268d30bef8",
+    "title": "Float Decorating Viewing Open to Public in Pasadena Starting Monday",
+    "category": "local",
+    "sent_at": "2026-12-25T23:51:17.329195+00:00"
+  },
+  {
+    "id": "11875a1a40075a894c73",
+    "title": "South Pasadena Police to Hold DUI Checkpoint Dec. 26; Pasadena Plans Extra Patrols Through Jan. 1",
+    "category": "local",
+    "sent_at": "2026-12-25T23:51:17.329195+00:00"
+  },
+  {
+    "id": "7286d4da4d6067d15aa6",
+    "title": "State Senator Tells Eaton Fire Survivors to Get Lenders’ Payout Requirements in Writing",
+    "category": "local",
+    "sent_at": "2026-12-25T23:51:17.329195+00:00"
+  },
+  {
+    "id": "ce3cf4a888cd4d6de9f1",
+    "title": "Keanu Reeves Sets Official Return to John Wick Franchise for New Movie",
+    "category": "entertainment",
+    "sent_at": "2026-12-25T23:51:17.329195+00:00"
+  },
+  {
+    "id": "a1ca94012bfd4d8876b5",
+    "title": "Christmas Eve Box Office: ‘Avengers: Doomsday’ Leads With Sizable $24 Million, ‘Jumanji 3’ Scores $5.6 Million in Previews",
+    "category": "entertainment",
+    "sent_at": "2026-12-25T23:51:17.329195+00:00"
+  },
+  {
+    "id": "2a39c873cbdc2989cce8",
+    "title": "Ted Grossman Dies: Stuntman, Actor In ‘Jaws,’ Indiana Jones Pics & Others Who Worked Often With Spielberg Was 95",
+    "category": "obituaries",
+    "sent_at": "2026-12-25T23:51:17.329195+00:00"
+  },
+  {
+    "id": "5335d71138c9e0eb6f76",
+    "title": "Caltech Holds Undergraduate Tuition Steady for 2027–28 Academic Year",
+    "category": "local",
+    "sent_at": "2026-12-25T23:51:17.329195+00:00"
+  },
+  {
+    "id": "217d1eca169e362d4d32",
+    "title": "County Closes Southeast Entrance to Pasadena’s Hahamongna Park for Construction Through June 2027",
+    "category": "local",
+    "sent_at": "2026-12-25T23:51:17.329195+00:00"
+  },
+  {
+    "id": "dd698de7fb05a3a39650",
+    "title": "Netflix Drops Christmas Day Look at ‘Bridgerton’ Season 5, Announces Premiere Date",
+    "category": "entertainment",
+    "sent_at": "2026-12-25T23:51:17.329195+00:00"
+  },
+  {
+    "id": "7c926e70cee8ce1b8c26",
+    "title": "‘Bridgerton’ Season 5 First Look: Francesca and Michaela’s Love Story Gets May Release Date, All Episodes Dropping at Once",
+    "category": "entertainment",
+    "sent_at": "2026-12-25T23:51:17.329195+00:00"
+  },
+  {
+    "id": "675f7f01779a60680a44",
+    "title": "‘Wednesday’, ‘One Piece’, ‘Untamed’, ‘The Watcher’, ‘Forever’ Among 19 Netflix Series To Return In 2027",
+    "category": "entertainment",
+    "sent_at": "2026-12-25T23:51:17.329195+00:00"
+  },
+  {
+    "id": "bf256503a487fb2fa59c",
+    "title": "Rick Du Brow, Longtime TV Columnist for UPI, Los Angeles Herald-Examiner and L.A. Times, Dies at 94",
+    "category": "obituaries",
+    "sent_at": "2026-12-25T23:51:17.329195+00:00"
+  },
+  {
+    "id": "0329be428ee34afa24ad",
+    "title": "Jeff Headlee Dies: ‘Mountain Monsters’ Cast Member Was 69",
+    "category": "obituaries",
+    "sent_at": "2026-12-25T23:51:17.329195+00:00"
   }
 ]
