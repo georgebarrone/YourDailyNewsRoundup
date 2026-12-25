@@ -1,95 +1,5 @@
 [
   {
-    "id": "cb9d4230db1867e1770f",
-    "title": "Godzilla Minus Zero Opening Weekend Box Office Breaks A Foreign-Language Film Records",
-    "category": "entertainment",
-    "sent_at": "2026-11-08T23:37:03.423997+00:00"
-  },
-  {
-    "id": "3f503ca86beb8558f785",
-    "title": "Nvidia launches investigation into CEO's affair with suspected Chinese spy",
-    "category": "technology",
-    "sent_at": "2026-11-08T23:37:03.423997+00:00"
-  },
-  {
-    "id": "f0be6325bfc4dec9fdd9",
-    "title": "Here’s the full text of Jensen Huang’s memo to Nvidia",
-    "category": "technology",
-    "sent_at": "2026-11-08T23:37:03.423997+00:00"
-  },
-  {
-    "id": "8a86cf9d70b8065c8241",
-    "title": "Nvidia will investigate CEO Jensen Huang’s relationship with possible Chinese spy",
-    "category": "technology",
-    "sent_at": "2026-11-08T23:37:03.423997+00:00"
-  },
-  {
-    "id": "c08233254ab556923442",
-    "title": "Elvis and Eminem rights holders are suing Suno",
-    "category": "technology",
-    "sent_at": "2026-11-08T23:37:03.423997+00:00"
-  },
-  {
-    "id": "d1d29453d583846bd777",
-    "title": "Epic Games Launcher is coming to SteamOS",
-    "category": "gaming",
-    "sent_at": "2026-11-08T23:37:03.423997+00:00"
-  },
-  {
-    "id": "660b05bf26bc16f8a352",
-    "title": "John Frieda obituary",
-    "category": "obituaries",
-    "sent_at": "2026-11-08T23:37:03.423997+00:00"
-  },
-  {
-    "id": "2608eddc055b0e5177ff",
-    "title": "Alan Jones obituary",
-    "category": "obituaries",
-    "sent_at": "2026-11-08T23:37:03.423997+00:00"
-  },
-  {
-    "id": "c620face59de8eda724d",
-    "title": "In Spite Of Close Count, Odds Heavily Against Measure PFD Passage",
-    "category": "local",
-    "sent_at": "2026-11-10T02:39:21.525311+00:00"
-  },
-  {
-    "id": "6e7d000a3e2ee8c9cbed",
-    "title": "Pasadena’s Share of County Health Care Tax on the Table as Council Meets With Supervisor Barger Today",
-    "category": "local",
-    "sent_at": "2026-11-10T02:39:21.525311+00:00"
-  },
-  {
-    "id": "a0b10a6707580ba6dbf9",
-    "title": "City Seeks $300,000 Increase in Disaster Recovery Consulting Contract",
-    "category": "local",
-    "sent_at": "2026-11-10T02:39:21.525311+00:00"
-  },
-  {
-    "id": "9816b496677055e30e09",
-    "title": "Hegseth faces impeachment push as Congress returns to Washington",
-    "category": "politics",
-    "sent_at": "2026-11-10T02:39:21.525311+00:00"
-  },
-  {
-    "id": "85831887198483330119",
-    "title": "Republican congressman to force impeachment vote on Defence Secretary Hegseth",
-    "category": "politics",
-    "sent_at": "2026-11-10T02:39:21.525311+00:00"
-  },
-  {
-    "id": "2b5fed7926979b424f9c",
-    "title": "Thomas Massie files articles of impeachment against Defense Secretary Pete Hegseth",
-    "category": "politics",
-    "sent_at": "2026-11-10T02:39:21.525311+00:00"
-  },
-  {
-    "id": "2af726fc33c0ae3fe74d",
-    "title": "HBO Max-Paramount Plus Bundle Officially Confirmed for 2027",
-    "category": "entertainment",
-    "sent_at": "2026-11-10T02:39:21.525311+00:00"
-  },
-  {
     "id": "69853b9f4ffa8885ae63",
     "title": "Skydance Q3 Profit Powered By Studios, Streaming",
     "category": "entertainment",
@@ -4498,5 +4408,95 @@
     "title": "Sir Michael Holroyd obituary",
     "category": "obituaries",
     "sent_at": "2026-12-24T00:09:51.210342+00:00"
+  },
+  {
+    "id": "04df8d32e68b24cf821e",
+    "title": "State Farm Extends Housing Payments for LA Fire Survivors",
+    "category": "local",
+    "sent_at": "2026-12-25T00:07:37.142621+00:00"
+  },
+  {
+    "id": "e764a6be91c166d369d7",
+    "title": "State Farm extends living expense payments to Eaton and Palisades fire victims, county officials say",
+    "category": "local",
+    "sent_at": "2026-12-25T00:07:37.142621+00:00"
+  },
+  {
+    "id": "bf807f12f0300500b461",
+    "title": "Becerra Taps Former Classroom Teacher As New Education Commissioner",
+    "category": "local",
+    "sent_at": "2026-12-25T00:07:37.142621+00:00"
+  },
+  {
+    "id": "d747e4cfc221704e81c2",
+    "title": "Becerra taps ex-LAUSD leader Karla Estrada as state's first education commissioner",
+    "category": "local",
+    "sent_at": "2026-12-25T00:07:37.142621+00:00"
+  },
+  {
+    "id": "14b453c704c2f398fb0b",
+    "title": "JPL’s Curiosity Rover Breaks Record for Longest Mission on Mars",
+    "category": "local",
+    "sent_at": "2026-12-25T00:07:37.142621+00:00"
+  },
+  {
+    "id": "820c6c021674915bc6d2",
+    "title": "U.S. and China agree to extend their trade truce for 6 months",
+    "category": "politics",
+    "sent_at": "2026-12-25T00:07:37.142621+00:00"
+  },
+  {
+    "id": "333860d9c28f1d587916",
+    "title": "Former Oakland Mayor Sheng Thao convicted in federal corruption case",
+    "category": "politics",
+    "sent_at": "2026-12-25T00:07:37.142621+00:00"
+  },
+  {
+    "id": "dcf40ff0439b88e7c7fc",
+    "title": "Lakers’ Multibillion Dollar TV Rights Battle Gets Ugly",
+    "category": "entertainment",
+    "sent_at": "2026-12-25T00:07:37.142621+00:00"
+  },
+  {
+    "id": "2de31054ccbc7c0c1933",
+    "title": "Curry Barker’s ‘Anything But Ghosts’ Trailer Becomes Focus Features’ Biggest Debut Of All Time",
+    "category": "entertainment",
+    "sent_at": "2026-12-25T00:07:37.142621+00:00"
+  },
+  {
+    "id": "f316dda5f9c36a5ec7af",
+    "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+    "category": "technology",
+    "sent_at": "2026-12-25T00:07:37.142621+00:00"
+  },
+  {
+    "id": "b133896b5b68dcc84b73",
+    "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
+    "category": "technology",
+    "sent_at": "2026-12-25T00:07:37.142621+00:00"
+  },
+  {
+    "id": "70f2ce78fa2394e2e5a2",
+    "title": "Trump says he'll sign chips export bill after announcing extension of trade truce with China",
+    "category": "technology",
+    "sent_at": "2026-12-25T00:07:37.142621+00:00"
+  },
+  {
+    "id": "62bc3d8a33c84b0dd29e",
+    "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+    "category": "gaming",
+    "sent_at": "2026-12-25T00:07:37.142621+00:00"
+  },
+  {
+    "id": "59dde84cc155c073739c",
+    "title": "Clint Eastwood, Oscar-Winning Actor and Director Who Filmed in Pasadena, Dies at 96",
+    "category": "obituaries",
+    "sent_at": "2026-12-25T00:07:37.142621+00:00"
+  },
+  {
+    "id": "9694031ef443be6a45b7",
+    "title": "Emergency declared at smoldering L.A. landfill",
+    "category": "local",
+    "sent_at": "2026-12-25T00:07:37.142621+00:00"
   }
 ]
