@@ -1,95 +1,5 @@
 [
   {
-    "id": "490de74cb07d511e4ddf",
-    "title": "Pasadena Route 66 Businesses Face Thursday Deadline for Preservation Grants",
-    "category": "local",
-    "sent_at": "2026-11-12T01:52:35.788100+00:00"
-  },
-  {
-    "id": "48c2aac558c6694d4415",
-    "title": "Pasadena Residents Can Get Exclusive January 1, 2027 Rose Bowl Game Tickets on Friday",
-    "category": "local",
-    "sent_at": "2026-11-12T01:52:35.788100+00:00"
-  },
-  {
-    "id": "ee0cf51951baad4ff1f2",
-    "title": "Scott Colom Projected To Win U.S. Senate Race In Mississippi",
-    "category": "politics",
-    "sent_at": "2026-11-12T01:52:35.788100+00:00"
-  },
-  {
-    "id": "dd2e720e9d97f4cacbce",
-    "title": "Democrat Scott Colom seals historic win in Mississippi Senate race",
-    "category": "politics",
-    "sent_at": "2026-11-12T01:52:35.788100+00:00"
-  },
-  {
-    "id": "171e9bcc0b7d81a1a28c",
-    "title": "News Wrap: Democrat Scott Colom defeats Mississippi Sen. Cindy Hyde-Smith",
-    "category": "politics",
-    "sent_at": "2026-11-12T01:52:35.788100+00:00"
-  },
-  {
-    "id": "aa88c85c76c03aca85c7",
-    "title": "Hegseth and advisers reprimanded by guard at Tomb of the Unknown Soldier",
-    "category": "politics",
-    "sent_at": "2026-11-12T01:52:35.788100+00:00"
-  },
-  {
-    "id": "f75a842f6afb9e764fc9",
-    "title": "Netflix Poised to Buy Radford Studio Lot at Auction for Steep Discount",
-    "category": "entertainment",
-    "sent_at": "2026-11-12T01:52:35.788100+00:00"
-  },
-  {
-    "id": "cc3a103d7c811b28f348",
-    "title": "‘Constantine’ Director Feels “More Hopeful” For Sequel Following James Gunn & Peter Safran’s DC Studios Exit",
-    "category": "entertainment",
-    "sent_at": "2026-11-12T01:52:35.788100+00:00"
-  },
-  {
-    "id": "a6547f8cea67f8f6609b",
-    "title": "Nvidia is reportedly preparing to fire Jensen Huang",
-    "category": "technology",
-    "sent_at": "2026-11-12T01:52:35.788100+00:00"
-  },
-  {
-    "id": "eb294a56c70bf2d1f7b8",
-    "title": "Nvidia’s stock drops as board reportedly preps to oust CEO Jensen Huang",
-    "category": "technology",
-    "sent_at": "2026-11-12T01:52:35.788100+00:00"
-  },
-  {
-    "id": "57364581a5052ad006a2",
-    "title": "CEO Jensen Huang's job is suddenly on the line at Nvidia",
-    "category": "technology",
-    "sent_at": "2026-11-12T01:52:35.788100+00:00"
-  },
-  {
-    "id": "df17769d5017f3353bcf",
-    "title": "Meta Removes Russell Brand’s Instagram & Facebook Account After Rape Conviction",
-    "category": "technology",
-    "sent_at": "2026-11-12T01:52:35.788100+00:00"
-  },
-  {
-    "id": "2619eeae036e37dcb789",
-    "title": "Russell Brand’s Instagram Account Removed By Meta After Rape Conviction",
-    "category": "technology",
-    "sent_at": "2026-11-12T01:52:35.788100+00:00"
-  },
-  {
-    "id": "92bde755004877b47691",
-    "title": "Loot boxes, influencers, and addictive features face an EU crackdown",
-    "category": "gaming",
-    "sent_at": "2026-11-12T01:52:35.788100+00:00"
-  },
-  {
-    "id": "203c533aa2ae6adff936",
-    "title": "Anthony Clark Dies: Comedian And ‘Yes, Dear’ Star Was 62",
-    "category": "obituaries",
-    "sent_at": "2026-11-12T01:52:35.788100+00:00"
-  },
-  {
     "id": "ff89617d79fe88b22c2c",
     "title": "Anthony Clark, Comedian and ‘Yes, Dear’ Actor, Dies at 62",
     "category": "obituaries",
@@ -4498,5 +4408,95 @@
     "title": "Jeff Headlee Dies: ‘Mountain Monsters’ Cast Member Was 69",
     "category": "obituaries",
     "sent_at": "2026-12-25T23:51:17.329195+00:00"
+  },
+  {
+    "id": "a041ca1eee7384b703ea",
+    "title": "Paintballs Strike Two Outside Rose Bowl",
+    "category": "local",
+    "sent_at": "2026-12-26T23:31:40.583310+00:00"
+  },
+  {
+    "id": "e76997776b7d5e8ab395",
+    "title": "Mississippi State to Treat Rose Parade Float Builders in Pasadena to Campus-Made Ice Cream",
+    "category": "local",
+    "sent_at": "2026-12-26T23:31:40.583310+00:00"
+  },
+  {
+    "id": "0369f6658b83634f8cd1",
+    "title": "Caltech Astronomy Center in Pasadena Marks 40 Years as It Helps Run NASA’s Roman Telescope",
+    "category": "local",
+    "sent_at": "2026-12-26T23:31:40.583310+00:00"
+  },
+  {
+    "id": "740e57f85b99dd1bded1",
+    "title": "Week in Politics:Congress passes chips export bill; Pelosi and McConnell retire",
+    "category": "politics",
+    "sent_at": "2026-12-26T23:31:40.583310+00:00"
+  },
+  {
+    "id": "5033ff6cca0bb9661e77",
+    "title": "One company says Congress just gave it a green light for deep-sea mining",
+    "category": "politics",
+    "sent_at": "2026-12-26T23:31:40.583310+00:00"
+  },
+  {
+    "id": "84abae1f6e6b9e0f2603",
+    "title": "U.S. wildlife officials were left in the dark when Trump upended the Endangered Species Act",
+    "category": "politics",
+    "sent_at": "2026-12-26T23:31:40.583310+00:00"
+  },
+  {
+    "id": "ec9483459aa18b0ce4d9",
+    "title": "‘Harry Potter’ Conjures Up Biggest UK Audience For An HBO Series Since ‘Game Of Thrones’ Finale",
+    "category": "entertainment",
+    "sent_at": "2026-12-26T23:31:40.583310+00:00"
+  },
+  {
+    "id": "21921ebf22e498596c19",
+    "title": "Harry Potter HBO show streamed by 2.7m fans in UK as Christmas Day viewing falls on TV channels",
+    "category": "entertainment",
+    "sent_at": "2026-12-26T23:31:40.583310+00:00"
+  },
+  {
+    "id": "7df655afa7c71a9074e4",
+    "title": "‘Doomsday’ At $120M+ Leading Near-Record Holiday Frame; ‘Jumanji’ Posts Record $25M+ Christmas Day Bow – Saturday AM Box Office",
+    "category": "entertainment",
+    "sent_at": "2026-12-26T23:31:40.583310+00:00"
+  },
+  {
+    "id": "75cccd393a604d265935",
+    "title": "Christmas Box Office: ‘Avengers: Doomsday’ Remains No. 1 as ‘Jumanji 3’ Powers to $25.8 Million Opening Day",
+    "category": "entertainment",
+    "sent_at": "2026-12-26T23:31:40.583310+00:00"
+  },
+  {
+    "id": "8ed1f8b22d39fe6f8b41",
+    "title": "'Avengers: Doomsday' Dominates Christmas Box Office as Holiday Ticket Sales Surge",
+    "category": "entertainment",
+    "sent_at": "2026-12-26T23:31:40.583310+00:00"
+  },
+  {
+    "id": "c342217317bff1dbca4d",
+    "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+    "category": "technology",
+    "sent_at": "2026-12-26T23:31:40.583310+00:00"
+  },
+  {
+    "id": "b41328d61c54e8206323",
+    "title": "2026 was the year AI pace-quitting became a thing",
+    "category": "technology",
+    "sent_at": "2026-12-26T23:31:40.583310+00:00"
+  },
+  {
+    "id": "642a72420db706aef249",
+    "title": "007 First Light Underwent A Major Late-Development Overhaul After Disappointing Feedback",
+    "category": "gaming",
+    "sent_at": "2026-12-26T23:31:40.583310+00:00"
+  },
+  {
+    "id": "98927695f6b7ef33d71f",
+    "title": "‘So Many Families Still Aren’t Home,’ Barger Says Ahead of Eaton Fire Anniversary Gathering in Pasadena",
+    "category": "local",
+    "sent_at": "2026-12-26T23:31:40.583310+00:00"
   }
 ]
