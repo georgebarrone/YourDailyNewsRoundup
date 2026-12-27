@@ -1,101 +1,5 @@
 [
   {
-    "id": "ff89617d79fe88b22c2c",
-    "title": "Anthony Clark, Comedian and ‘Yes, Dear’ Actor, Dies at 62",
-    "category": "obituaries",
-    "sent_at": "2026-11-12T01:52:35.788100+00:00"
-  },
-  {
-    "id": "8c2ec564cc421f8de92b",
-    "title": "Fourth-Ranked Bruins, Unbeaten and at Their Highest Playoff Ranking, Host Illinois Friday at the Rose Bowl",
-    "category": "local",
-    "sent_at": "2026-11-12T01:52:35.788100+00:00"
-  },
-  {
-    "id": "ab0526e3442f9e8193d3",
-    "title": "CicLAvia Returns to Pasadena Sunday, Closing Parts of Colorado Boulevard and Raymond Avenue to Cars",
-    "category": "local",
-    "sent_at": "2026-11-13T00:59:50.823298+00:00"
-  },
-  {
-    "id": "ba1dcfa54774eddc1e11",
-    "title": "City Delays Hydrogen Bus Proposal as Questions Mount Over Technology’s Future",
-    "category": "local",
-    "sent_at": "2026-11-13T00:59:50.823298+00:00"
-  },
-  {
-    "id": "b09834f4e5138c81bebd",
-    "title": "Edison to Hold Pasadena Meeting Thursday on Eaton Fire Claims, Critics Call Offers Inadequate",
-    "category": "local",
-    "sent_at": "2026-11-13T00:59:50.823298+00:00"
-  },
-  {
-    "id": "7e293dd2557e53b6748d",
-    "title": "How Scott Colom won his longshot bid to flip Mississippi's Senate seat",
-    "category": "politics",
-    "sent_at": "2026-11-13T00:59:50.823298+00:00"
-  },
-  {
-    "id": "ab8e563fcf9342227c46",
-    "title": "Before Scott Colom, these two men were the last black US senators from Mississippi",
-    "category": "politics",
-    "sent_at": "2026-11-13T00:59:50.823298+00:00"
-  },
-  {
-    "id": "66d87e0f06d09b343c8b",
-    "title": "Cindy Holscher wins election for Kansas governor, extending Democrats' wave of victories",
-    "category": "politics",
-    "sent_at": "2026-11-13T00:59:50.823298+00:00"
-  },
-  {
-    "id": "a641096b78c7e0ff99f3",
-    "title": "Cindy Holscher wins in Kansas, holding governor's office for Democrats",
-    "category": "politics",
-    "sent_at": "2026-11-13T00:59:50.823298+00:00"
-  },
-  {
-    "id": "799bf52d3a15b8924e53",
-    "title": "‘Avatar: Seven Havens’ Sets Season 2 Release Date at Paramount+",
-    "category": "entertainment",
-    "sent_at": "2026-11-13T00:59:50.823298+00:00"
-  },
-  {
-    "id": "2d12ed0930c29d312923",
-    "title": "'Avatar: Seven Havens’ Season 2 Release Date Announcement Includes Some Shocking Good News",
-    "category": "entertainment",
-    "sent_at": "2026-11-13T00:59:50.823298+00:00"
-  },
-  {
-    "id": "60ccd13e758060d57d91",
-    "title": "‘Avatar: Seven Havens’ Sets Book 2 Release Date At Paramount+",
-    "category": "entertainment",
-    "sent_at": "2026-11-13T00:59:50.823298+00:00"
-  },
-  {
-    "id": "ca3a29db9a37ffb19327",
-    "title": "Scandal-hit Nvidia CEO Jensen Huang quits, plunging AI chipmaking giant into turmoil",
-    "category": "technology",
-    "sent_at": "2026-11-13T00:59:50.823298+00:00"
-  },
-  {
-    "id": "7f38fc753bc5cf702eee",
-    "title": "Jensen Huang agrees to testify before Congress",
-    "category": "politics",
-    "sent_at": "2026-11-13T00:59:50.823298+00:00"
-  },
-  {
-    "id": "7c88fba49af339300259",
-    "title": "‘It’s a mistake’: reactions from tech leaders on Jensen Huang’s resignation",
-    "category": "technology",
-    "sent_at": "2026-11-13T00:59:50.823298+00:00"
-  },
-  {
-    "id": "a487e36889862acfd354",
-    "title": "Microsoft Outlook is still down",
-    "category": "technology",
-    "sent_at": "2026-11-13T00:59:50.823298+00:00"
-  },
-  {
     "id": "0bcbe36b577e0e7206b9",
     "title": "Microsoft Outlook Still Down In 365 Outage As Company Investigates Possible Cause",
     "category": "technology",
@@ -4498,5 +4402,101 @@
     "title": "‘So Many Families Still Aren’t Home,’ Barger Says Ahead of Eaton Fire Anniversary Gathering in Pasadena",
     "category": "local",
     "sent_at": "2026-12-26T23:31:40.583310+00:00"
+  },
+  {
+    "id": "47e12e7354cdd2e57c3d",
+    "title": "Los Angeles Woman Shot in Hand Near Major Pasadena Intersection",
+    "category": "local",
+    "sent_at": "2026-12-27T23:40:39.077346+00:00"
+  },
+  {
+    "id": "1f6b3184a19adfc825f4",
+    "title": "Two-Alarm Apartment Fire Injures Three, Displaces Five",
+    "category": "local",
+    "sent_at": "2026-12-27T23:40:39.077346+00:00"
+  },
+  {
+    "id": "243c004b10f94b2e46ed",
+    "title": "Fillmore Street Closed Near Huntington Hospital Through January 2028",
+    "category": "local",
+    "sent_at": "2026-12-27T23:40:39.077346+00:00"
+  },
+  {
+    "id": "1d70fb8290ec47cfb936",
+    "title": "Trump says he plans to ban US cash transfers to Somalia",
+    "category": "politics",
+    "sent_at": "2026-12-27T23:40:39.077346+00:00"
+  },
+  {
+    "id": "6e458947da2ce73541cd",
+    "title": "Trump targets Somali remittances in new national security move",
+    "category": "politics",
+    "sent_at": "2026-12-27T23:40:39.077346+00:00"
+  },
+  {
+    "id": "4595d90eb9514f7a9680",
+    "title": "Box Office: ‘Avengers: Doomsday’ Dominates With $118 Million Over Christmas Weekend, ‘Jumanji: Open World’ Launches to $56 Million",
+    "category": "entertainment",
+    "sent_at": "2026-12-27T23:40:39.077346+00:00"
+  },
+  {
+    "id": "ff7bc9ccc8e934a4f84b",
+    "title": "‘Doomsday’ Rises To $1.5B; ‘Dune 3’ Worms Way To Near $400M; ‘Jumanji: Open World’ $114M Bow – Global Box Office",
+    "category": "entertainment",
+    "sent_at": "2026-12-27T23:40:39.077346+00:00"
+  },
+  {
+    "id": "77b3b259781eed04c0f5",
+    "title": "‘Harry Potter’ Divides Critics: HBO’s Series Is Both a Reboot ‘Worth Embracing’ and an ‘Emotionally, Artistically Empty Void’ That ‘Never Once Justifies Its Existence’",
+    "category": "entertainment",
+    "sent_at": "2026-12-27T23:40:39.077346+00:00"
+  },
+  {
+    "id": "d412c824fcf6ca72bea4",
+    "title": "‘Harry Potter’ HBO Series Reviews: What Critics Are Saying About the New Adaptation",
+    "category": "entertainment",
+    "sent_at": "2026-12-27T23:40:39.077346+00:00"
+  },
+  {
+    "id": "205ba10eaacf0b55d890",
+    "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+    "category": "technology",
+    "sent_at": "2026-12-27T23:40:39.077346+00:00"
+  },
+  {
+    "id": "7f526381658765fe3047",
+    "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+    "category": "technology",
+    "sent_at": "2026-12-27T23:40:39.077346+00:00"
+  },
+  {
+    "id": "f8048ff1b94098f9f179",
+    "title": "Trump says he won't sign AI chips export control bill but it will become law without him",
+    "category": "technology",
+    "sent_at": "2026-12-27T23:40:39.077346+00:00"
+  },
+  {
+    "id": "460f60faf30389621d3e",
+    "title": "Lance Henriksen obituary",
+    "category": "obituaries",
+    "sent_at": "2026-12-27T23:40:39.077346+00:00"
+  },
+  {
+    "id": "680a65ffcc675bb4fb35",
+    "title": "New Forecast Points to Prolonged Rain for Pasadena’s New Year’s Holiday",
+    "category": "local",
+    "sent_at": "2026-12-27T23:40:39.077346+00:00"
+  },
+  {
+    "id": "1d7b3ea049650e089298",
+    "title": "Pasadena To Conduct 38th Kwanzaa Celebration Monday",
+    "category": "local",
+    "sent_at": "2026-12-27T23:40:39.077346+00:00"
+  },
+  {
+    "id": "c7af52f437e0062b90e7",
+    "title": "Denosh Bennett Dies: ‘Making the Band’ & ‘Hairspray Live!’ Performer Was 50",
+    "category": "obituaries",
+    "sent_at": "2026-12-27T23:40:39.077346+00:00"
   }
 ]
