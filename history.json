@@ -1,149 +1,5 @@
 [
   {
-    "id": "297423127a965a029edf",
-    "title": "Box Office: Johnny Depp’s ‘Ebenezer’ Leads With $6.7 Million on Opening Day, ‘How to Rob a Bank’ Struggling With $2.2 Million on Friday",
-    "category": "entertainment",
-    "sent_at": "2026-11-14T23:49:28.610632+00:00"
-  },
-  {
-    "id": "5ff08b1ef3e37111e457",
-    "title": "Magic: The Gathering is getting a Netflix animated series. For real this time.",
-    "category": "entertainment",
-    "sent_at": "2026-11-14T23:49:28.610632+00:00"
-  },
-  {
-    "id": "6756af101ccd97a8ceb7",
-    "title": "SpaceX successfully catches top of huge Starship rocket for first time",
-    "category": "technology",
-    "sent_at": "2026-11-14T23:49:28.610632+00:00"
-  },
-  {
-    "id": "c319b12e1cc2fac305d4",
-    "title": "Watch SpaceX successfully execute the first ‘chopstick’ catch of Starship",
-    "category": "technology",
-    "sent_at": "2026-11-14T23:49:28.610632+00:00"
-  },
-  {
-    "id": "fc1d70bba296bc73c153",
-    "title": "Elon Musk, other tech execs sign petition calling on Nvidia to reinstate Jensen Huang",
-    "category": "technology",
-    "sent_at": "2026-11-14T23:49:28.610632+00:00"
-  },
-  {
-    "id": "2aa03c066859e1b0cc52",
-    "title": "League of Legends: New Dawn Revealed, Major Overhaul Set for 2027",
-    "category": "gaming",
-    "sent_at": "2026-11-14T23:49:28.610632+00:00"
-  },
-  {
-    "id": "b8b9f225d750dd38e0ab",
-    "title": "Richard Sterban Dies: Oak Ridge Boys Bass Singer Behind “Elvira” Riff Was 83",
-    "category": "obituaries",
-    "sent_at": "2026-11-14T23:49:28.610632+00:00"
-  },
-  {
-    "id": "f12ff0b203462764efa6",
-    "title": "CicLAvia Bans Cars, Opens Miles of Colorado Boulevard and Raymond Avenue to People-Powered Travel on Sunday",
-    "category": "local",
-    "sent_at": "2026-11-15T23:55:03.755364+00:00"
-  },
-  {
-    "id": "7372d1607b4e9d1955aa",
-    "title": "Pasadena Joins Worldwide Salute as Voyager 1 Nears One Light-Day From Earth",
-    "category": "local",
-    "sent_at": "2026-11-15T23:55:03.755364+00:00"
-  },
-  {
-    "id": "bdadd3af2739694cce67",
-    "title": "Pasadena Man Arrested After Alleged Carjacking, Assault and Freeway Pursuit Into Monrovia",
-    "category": "local",
-    "sent_at": "2026-11-15T23:55:03.755364+00:00"
-  },
-  {
-    "id": "c5b9e8b33608a93cb7ab",
-    "title": "Judge temporarily blocks Trump from moving ahead on D.C. public golf course redevelopment",
-    "category": "politics",
-    "sent_at": "2026-11-15T23:55:03.755364+00:00"
-  },
-  {
-    "id": "5ab638cc62c23afdb1d4",
-    "title": "Judge blocks Trump closure of 'Trash Island' Washington DC golf course on Sunday",
-    "category": "politics",
-    "sent_at": "2026-11-15T23:55:03.755364+00:00"
-  },
-  {
-    "id": "f1f4355ad1f78180c2e4",
-    "title": "Trump blasts judge for halting his Washington golf project and says he will appeal",
-    "category": "politics",
-    "sent_at": "2026-11-15T23:55:03.755364+00:00"
-  },
-  {
-    "id": "eb3620fcc54820fa6513",
-    "title": "Transportation head vows to find 'root cause' of ground stop. Trump breaks his silence on breakdown",
-    "category": "politics",
-    "sent_at": "2026-11-15T23:55:03.755364+00:00"
-  },
-  {
-    "id": "6037d3737376bae99501",
-    "title": "Politics chat: Duffy calls for more funding, Democrats plans for accountability",
-    "category": "politics",
-    "sent_at": "2026-11-15T23:55:03.755364+00:00"
-  },
-  {
-    "id": "5bfebd58b9443dcaccf7",
-    "title": "Copper wire upgrade behind US flight suspension, transport secretary says",
-    "category": "politics",
-    "sent_at": "2026-11-15T23:55:03.755364+00:00"
-  },
-  {
-    "id": "6c2c64409dfbba0f00e1",
-    "title": "Congress wants to tighten export rules on AI chips after Nvidia spy scandal",
-    "category": "politics",
-    "sent_at": "2026-11-15T23:55:03.755364+00:00"
-  },
-  {
-    "id": "1f9f1f576da02f48f907",
-    "title": "‘Slow Horses’ Will End With Season 8, Says Olivia Cooke: ‘We’re All Melancholy… The Show’s Been a Shining Light’",
-    "category": "entertainment",
-    "sent_at": "2026-11-15T23:55:03.755364+00:00"
-  },
-  {
-    "id": "74d9263168380c2c50fc",
-    "title": "Olivia Cooke Says ‘Slow Horses’ Season 8 Could Be Its “Last,” But “Never Say Never”",
-    "category": "entertainment",
-    "sent_at": "2026-11-15T23:55:03.755364+00:00"
-  },
-  {
-    "id": "ec08cd6ea7877da40aa1",
-    "title": "Box Office: Johnny Depp’s ‘Ebenezer’ Opens to No. 1 With $19 Million, ‘How to Rob a Bank’ Stumbles With $5 Million Debut",
-    "category": "entertainment",
-    "sent_at": "2026-11-15T23:55:03.755364+00:00"
-  },
-  {
-    "id": "6cd990381d44f814d6de",
-    "title": "Johnny Depp’s ‘Ebenezer’ Richer Abroad At $42M WW; ‘Ramayana’ Nears $150M WW; ‘Godzilla Minus Zero’ Roars Past $100M WW; ‘Wildwood’ $70M – Global Box Office",
-    "category": "entertainment",
-    "sent_at": "2026-11-15T23:55:03.755364+00:00"
-  },
-  {
-    "id": "c2f25579ac81153aa885",
-    "title": "Johnny Depp’s ‘Ebenezer’ Unwraps $19M to Win Weekend in Box Office Return",
-    "category": "entertainment",
-    "sent_at": "2026-11-15T23:55:03.755364+00:00"
-  },
-  {
-    "id": "8dac1c0e33dbad4652ba",
-    "title": "Vulcan rocket fails during launch, dealing major blow to SpaceX competitors",
-    "category": "technology",
-    "sent_at": "2026-11-15T23:55:03.755364+00:00"
-  },
-  {
-    "id": "9e09af32ba885800c8f4",
-    "title": "Vulcan rocket fails, destroying 40 Amazon Leo satellites",
-    "category": "technology",
-    "sent_at": "2026-11-15T23:55:03.755364+00:00"
-  },
-  {
     "id": "c6961f987ca79261d8e1",
     "title": "Nintendo Switch 2 Is Finally Getting Capcom’s Fastest-Selling Game Ever",
     "category": "gaming",
@@ -4498,5 +4354,149 @@
     "title": "‘XO, Kitty’ Star Anna Cathcart Reacts to Netflix Series Cancellation: ‘A Corner of My Heart Will Always Have an XO Engraved on It’",
     "category": "entertainment",
     "sent_at": "2026-12-30T01:17:10.757170+00:00"
+  },
+  {
+    "id": "0b29f8357918be22831a",
+    "title": "Rose Parade Postponed; Tournament Cannot Yet Confirm Saturday as New Date",
+    "category": "local",
+    "sent_at": "2026-12-31T01:00:03.777983+00:00"
+  },
+  {
+    "id": "2683f407a23943c2ed49",
+    "title": "Organisers halt Rose Parade as California pummelled by relentless storm",
+    "category": "politics",
+    "sent_at": "2026-12-31T01:00:03.777983+00:00"
+  },
+  {
+    "id": "bb6b9625ce297bca64b7",
+    "title": "For first time ever, the Rose Parade has been postponed due to weather",
+    "category": "local",
+    "sent_at": "2026-12-31T01:00:03.777983+00:00"
+  },
+  {
+    "id": "71a742f2fd161194a5fe",
+    "title": "L.A. fire survivors prepare for evacuations again, as major storm descends",
+    "category": "local",
+    "sent_at": "2026-12-31T01:00:03.777983+00:00"
+  },
+  {
+    "id": "80313927c5dde5a214c2",
+    "title": "Powerful storm pummels California, flooding streets and submerging vehicles",
+    "category": "politics",
+    "sent_at": "2026-12-31T01:00:03.777983+00:00"
+  },
+  {
+    "id": "a7d35e3cde95144c1856",
+    "title": "Edison Says Eaton Fire Compensation Payments Have Reached $835 Million as Claims Accelerate, Deadline is Thursday",
+    "category": "local",
+    "sent_at": "2026-12-31T01:00:03.777983+00:00"
+  },
+  {
+    "id": "e84b230b2cc1f6da49e5",
+    "title": "Trump calls Cuba strikes 'limited, measured, planned' in formal notification to Congress",
+    "category": "politics",
+    "sent_at": "2026-12-31T01:00:03.777983+00:00"
+  },
+  {
+    "id": "ed68d4c26705d602c807",
+    "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+    "category": "politics",
+    "sent_at": "2026-12-31T01:00:03.777983+00:00"
+  },
+  {
+    "id": "73e7c353a990d0bb14de",
+    "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
+    "category": "politics",
+    "sent_at": "2026-12-31T01:00:03.777983+00:00"
+  },
+  {
+    "id": "f47787139b8596dc6aa1",
+    "title": "Justice Department sues to block more California laws aimed at reining in federal agents",
+    "category": "politics",
+    "sent_at": "2026-12-31T01:00:03.777983+00:00"
+  },
+  {
+    "id": "0ae563627a1fe389c0b8",
+    "title": "Donald Trump Takes One Last Swipe At Soon-To-Be Ex-Governor Gavin Newsom With ICE Suit",
+    "category": "politics",
+    "sent_at": "2026-12-31T01:00:03.777983+00:00"
+  },
+  {
+    "id": "66dfe97c3c98558ee6c3",
+    "title": "Trump signs bill designating Oklahoma's 1921 Tulsa Race Massacre site a national monument",
+    "category": "politics",
+    "sent_at": "2026-12-31T01:00:03.777983+00:00"
+  },
+  {
+    "id": "6b2da9ddb22ab040d78c",
+    "title": "Netflix’s Bills-Broncos Christmas Day Game Scores Record 36 Million U.S. Viewers",
+    "category": "entertainment",
+    "sent_at": "2026-12-31T01:00:03.777983+00:00"
+  },
+  {
+    "id": "b5833d80b973d7fe0ad8",
+    "title": "Netflix Wins Christmas Day NFL Showdown, Bills-Broncos Set Christmas and Streaming Records",
+    "category": "entertainment",
+    "sent_at": "2026-12-31T01:00:03.777983+00:00"
+  },
+  {
+    "id": "2b9861628b22f9d3df2b",
+    "title": "Record-Breaking NFL Christmas Day Game Caps Off Big Month For Netflix",
+    "category": "entertainment",
+    "sent_at": "2026-12-31T01:00:03.777983+00:00"
+  },
+  {
+    "id": "050109fe143e27067582",
+    "title": "James Cameron Beats Lawsuit Claiming ‘Avatar’ Ripped Off Actor’s Likeness to Create Neytiri",
+    "category": "entertainment",
+    "sent_at": "2026-12-31T01:00:03.777983+00:00"
+  },
+  {
+    "id": "54213d25d5571147e19c",
+    "title": "James Cameron Beats Federal Claim Over ‘Avatar’ Character’s Likeness",
+    "category": "politics",
+    "sent_at": "2026-12-31T01:00:03.777983+00:00"
+  },
+  {
+    "id": "ba7e50009db05936b359",
+    "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+    "category": "technology",
+    "sent_at": "2026-12-31T01:00:03.777983+00:00"
+  },
+  {
+    "id": "fd4cbb07c8b8900e55bc",
+    "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+    "category": "politics",
+    "sent_at": "2026-12-31T01:00:03.777983+00:00"
+  },
+  {
+    "id": "cf481fc8aa3b010c7078",
+    "title": "Snap Inc., owner of Snapchat, to pay up to $500 million to resolve states' child safety claims",
+    "category": "local",
+    "sent_at": "2026-12-31T01:00:03.777983+00:00"
+  },
+  {
+    "id": "8fc32d8966601f43d36d",
+    "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+    "category": "technology",
+    "sent_at": "2026-12-31T01:00:03.777983+00:00"
+  },
+  {
+    "id": "9c32e781adf6d1724730",
+    "title": "Google says cutting-edge AI code stolen in Christmas hack",
+    "category": "technology",
+    "sent_at": "2026-12-31T01:00:03.777983+00:00"
+  },
+  {
+    "id": "41ca1a07871f5f9374f6",
+    "title": "Sidney Kimmel Dies: Film Producer, Fashion Mogul & Philanthropist Was 98",
+    "category": "obituaries",
+    "sent_at": "2026-12-31T01:00:03.777983+00:00"
+  },
+  {
+    "id": "222bf6488e27452ecea4",
+    "title": "Trump signs ban on prediction market gambling involving war and death",
+    "category": "technology",
+    "sent_at": "2026-12-31T01:00:03.777983+00:00"
   }
 ]
