@@ -1,89 +1,5 @@
 [
   {
-    "id": "327d80395b29a8622355",
-    "title": "California sues OpenAI over hacking risks",
-    "category": "technology",
-    "sent_at": "2026-11-17T02:55:03.210267+00:00"
-  },
-  {
-    "id": "bfb77a52703506217610",
-    "title": "U.S. works to close loophole that let China access advanced AI chips",
-    "category": "technology",
-    "sent_at": "2026-11-17T02:55:03.210267+00:00"
-  },
-  {
-    "id": "052427dde380780d1961",
-    "title": "Ray Tintori, Music Video Director and Filmmaker, Dies at 43",
-    "category": "obituaries",
-    "sent_at": "2026-11-17T02:55:03.210267+00:00"
-  },
-  {
-    "id": "6b3f9293b8b2b0bee44d",
-    "title": "Nvidia dismisses 'Bring Jensen Back' campaign as Trump backs effort to reinstate ex CEO",
-    "category": "technology",
-    "sent_at": "2026-11-17T02:55:03.210267+00:00"
-  },
-  {
-    "id": "d47c30c965378ba48c5b",
-    "title": "Trump backs campaign to reinstate Huang as CEO of Nvidia",
-    "category": "politics",
-    "sent_at": "2026-11-17T02:55:03.210267+00:00"
-  },
-  {
-    "id": "ae3d9685f670ac125fb3",
-    "title": "Tech leaders are convinced that Jensen Huang’s exit was a plot against him",
-    "category": "technology",
-    "sent_at": "2026-11-17T02:55:03.210267+00:00"
-  },
-  {
-    "id": "05228afb8dc7c67ebacd",
-    "title": "Explosive trash geyser heightens fear of health crisis around troubled L.A. area landfill",
-    "category": "local",
-    "sent_at": "2026-11-18T02:19:20.755657+00:00"
-  },
-  {
-    "id": "1ff0c55cda554879f5ca",
-    "title": "County Opens $12 Million Life Sciences Loan Fund With Potential for Pasadena Lab Development",
-    "category": "local",
-    "sent_at": "2026-11-18T02:19:20.755657+00:00"
-  },
-  {
-    "id": "957955371a8096193e56",
-    "title": "Burbank-Glendale-Pasadena Airport Authority Names Steven Baker New Executive Director",
-    "category": "local",
-    "sent_at": "2026-11-18T02:19:20.755657+00:00"
-  },
-  {
-    "id": "8553cf12a9bf1c795a17",
-    "title": "What's in Trump's $50 billion air traffic control overhaul plan",
-    "category": "politics",
-    "sent_at": "2026-11-18T02:19:20.755657+00:00"
-  },
-  {
-    "id": "356d4f2e8b0deee968ee",
-    "title": "Sen. Jack Reed says FAA needs a real plan, not just more money",
-    "category": "politics",
-    "sent_at": "2026-11-18T02:19:20.755657+00:00"
-  },
-  {
-    "id": "7e169f37829ab000e243",
-    "title": "US loses measles elimination status after 26 years amid record case numbers",
-    "category": "politics",
-    "sent_at": "2026-11-18T02:19:20.755657+00:00"
-  },
-  {
-    "id": "c1b0e7c21bbeab7e24c7",
-    "title": "Jeff Bezos Was ‘Heavily Involved’ in Casting Robert Pattinson as James Bond and Admits Initial Fears ‘Because He’s Already So Famous’",
-    "category": "entertainment",
-    "sent_at": "2026-11-18T02:19:20.755657+00:00"
-  },
-  {
-    "id": "f36abbce465e50c88e8e",
-    "title": "Jeff Bezos Says He Was “Heavily Involved” in Casting Robert Pattinson as James Bond",
-    "category": "entertainment",
-    "sent_at": "2026-11-18T02:19:20.755657+00:00"
-  },
-  {
     "id": "3f70c47179d4906e22bd",
     "title": "Jeff Bezos says he was ‘heavily involved’ in picking the new James Bond",
     "category": "technology",
@@ -4498,5 +4414,89 @@
     "title": "Stuart Pollok, Producer on ‘One of the Hollywood Ten’ and ‘A Quiet Passion,’ Dies at 63",
     "category": "obituaries",
     "sent_at": "2027-01-01T01:20:06.254507+00:00"
+  },
+  {
+    "id": "4dc60b23c982852c0382",
+    "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+    "category": "local",
+    "sent_at": "2027-01-02T01:09:32.538877+00:00"
+  },
+  {
+    "id": "13a8a0dd6492b456b78a",
+    "title": "Photos: Atmospheric river storm creates havoc in Southland on New Year's Day",
+    "category": "local",
+    "sent_at": "2027-01-02T01:09:32.538877+00:00"
+  },
+  {
+    "id": "6782840c78dda607cd26",
+    "title": "Rose Bowl Game Postponed to Saturday Because of Storm",
+    "category": "local",
+    "sent_at": "2027-01-02T01:09:32.538877+00:00"
+  },
+  {
+    "id": "8a405a92eb3cf6461175",
+    "title": "California high court rejects governor's request to commute hundreds of death row sentences",
+    "category": "politics",
+    "sent_at": "2027-01-02T01:09:32.538877+00:00"
+  },
+  {
+    "id": "eb0b09603a7591a2416b",
+    "title": "In outgoing move, Newsom commutes 167 death sentences, implores California Supreme Court for more",
+    "category": "politics",
+    "sent_at": "2027-01-02T01:09:32.538877+00:00"
+  },
+  {
+    "id": "7069a4938bbb31e710c9",
+    "title": "Trump invokes 1950s anti-communist law after U.S. strikes on Cuba draw criticism",
+    "category": "politics",
+    "sent_at": "2027-01-02T01:09:32.538877+00:00"
+  },
+  {
+    "id": "2ba741122e35697ab5cd",
+    "title": "Disney rings in the new year with full trailer for Ahsoka S2",
+    "category": "entertainment",
+    "sent_at": "2027-01-02T01:09:32.538877+00:00"
+  },
+  {
+    "id": "866a936d2cbc04786895",
+    "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+    "category": "technology",
+    "sent_at": "2027-01-02T01:09:32.538877+00:00"
+  },
+  {
+    "id": "84992e71ae9fb1443ab5",
+    "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+    "category": "technology",
+    "sent_at": "2027-01-02T01:09:32.538877+00:00"
+  },
+  {
+    "id": "f5e452a112b733cefaa5",
+    "title": "Louie Pérez Dies: Los Lobos Guitarist & Founding Member Was 73",
+    "category": "obituaries",
+    "sent_at": "2027-01-02T01:09:32.538877+00:00"
+  },
+  {
+    "id": "24f285940f88f98af96c",
+    "title": "Louie Pérez, co-founder of La Bamba hitmakers Los Lobos, dies at 73",
+    "category": "obituaries",
+    "sent_at": "2027-01-02T01:09:32.538877+00:00"
+  },
+  {
+    "id": "36acc1d6577328877e28",
+    "title": "Google raises Pixel 11 prices by up to $350",
+    "category": "technology",
+    "sent_at": "2027-01-02T01:09:32.538877+00:00"
+  },
+  {
+    "id": "a6785101078e85e964f1",
+    "title": "Terri White Dies: Broadway Star Of ‘Ain’t Misbehavin’’ & ‘Chicago’ Was 73",
+    "category": "obituaries",
+    "sent_at": "2027-01-02T01:09:32.538877+00:00"
+  },
+  {
+    "id": "5e427e97c1b7d26cb8b9",
+    "title": "Luciana Arrighi obituary",
+    "category": "obituaries",
+    "sent_at": "2027-01-02T01:09:32.538877+00:00"
   }
 ]
